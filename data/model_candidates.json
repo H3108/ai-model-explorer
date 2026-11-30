@@ -6838,5 +6838,20 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-23",
     "status": "pending"
+  },
+  {
+    "id": "together-deepseek-ai-deepseek-v4-1-flash-1017-fast",
+    "provider_id": "together",
+    "name": "Together Deepseek AI Deepseek V4 1 Flash 1017 Fast",
+    "name_cn": "",
+    "one_liner_cn": "",
+    "context_window": 1048576,
+    "input_price_per_mtok": 0.6,
+    "output_price_per_mtok": 2.4,
+    "source": "litellm",
+    "source_key": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast",
+    "source_url": "https://models.litellm.ai/",
+    "discovered_at": "2026-11-30",
+    "status": "pending"
   }
 ]
