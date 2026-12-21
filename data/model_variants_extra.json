@@ -1,5 +1,375 @@
 [
   {
+    "id": "google-gemini-2-5-flash-image",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Gemini 2.5 Flash Image",
+    "name_cn": "Gemini 2.5 Flash Image",
+    "model_id": "google/gemini-2.5-flash-image",
+    "one_liner_cn": "Google Gemini 图像生成模型，支持文本生图与图像编辑。",
+    "context_window": 32768,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.3,
+    "output_price_per_mtok": 2.5,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Image",
+      "Vision"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "图像生成与编辑模型"
+      },
+      "coding": {
+        "tier": "none",
+        "basis": "不适用于代码生成"
+      },
+      "agent": {
+        "tier": "low",
+        "basis": "支持多轮图像工作流"
+      },
+      "knowledge": {
+        "tier": "low",
+        "basis": "图像生成模型"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "支持多语言提示词"
+      }
+    },
+    "best_for": [
+      "图片生成",
+      "图片编辑"
+    ],
+    "avoid_for": [
+      "长文本推理"
+    ],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-2.5-flash-image",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "last_verified_at": "2026-12-21",
+    "last_checked_at": "2026-12-21",
+    "aliases": [
+      "google-gemini-2-5-flash-image",
+      "google/gemini-2.5-flash-image",
+      "Gemini 2.5 Flash Image"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "image",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_image",
+    "benchmarks": [],
+    "data_note": "根据 OpenRouter 目录发现并登记，价格与能力信息待官方资料持续复核。"
+  },
+  {
+    "id": "google-gemini-3-1-flash-lite-image",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Gemini 3.1 Flash Lite Image",
+    "name_cn": "Gemini 3.1 Flash Lite Image",
+    "model_id": "google/gemini-3.1-flash-lite-image",
+    "one_liner_cn": "Google Gemini 图像生成模型，支持文本生图与图像编辑。",
+    "context_window": 65536,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.25,
+    "output_price_per_mtok": 1.5,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Image",
+      "Vision"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "图像生成与编辑模型"
+      },
+      "coding": {
+        "tier": "none",
+        "basis": "不适用于代码生成"
+      },
+      "agent": {
+        "tier": "low",
+        "basis": "支持多轮图像工作流"
+      },
+      "knowledge": {
+        "tier": "low",
+        "basis": "图像生成模型"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "支持多语言提示词"
+      }
+    },
+    "best_for": [
+      "图片生成",
+      "图片编辑"
+    ],
+    "avoid_for": [
+      "长文本推理"
+    ],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.1-flash-lite-image",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "last_verified_at": "2026-12-21",
+    "last_checked_at": "2026-12-21",
+    "aliases": [
+      "google-gemini-3-1-flash-lite-image",
+      "google/gemini-3.1-flash-lite-image",
+      "Gemini 3.1 Flash Lite Image"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "image",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_image",
+    "benchmarks": [],
+    "data_note": "根据 OpenRouter 目录发现并登记，价格与能力信息待官方资料持续复核。"
+  },
+  {
+    "id": "google-gemini-3-1-flash-image",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Gemini 3.1 Flash Image",
+    "name_cn": "Gemini 3.1 Flash Image",
+    "model_id": "google/gemini-3.1-flash-image",
+    "one_liner_cn": "Google Gemini 图像生成模型，支持文本生图与图像编辑。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.5,
+    "output_price_per_mtok": 3,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Image",
+      "Vision"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "图像生成与编辑模型"
+      },
+      "coding": {
+        "tier": "none",
+        "basis": "不适用于代码生成"
+      },
+      "agent": {
+        "tier": "low",
+        "basis": "支持多轮图像工作流"
+      },
+      "knowledge": {
+        "tier": "low",
+        "basis": "图像生成模型"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "支持多语言提示词"
+      }
+    },
+    "best_for": [
+      "图片生成",
+      "图片编辑"
+    ],
+    "avoid_for": [
+      "长文本推理"
+    ],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.1-flash-image",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "last_verified_at": "2026-12-21",
+    "last_checked_at": "2026-12-21",
+    "aliases": [
+      "google-gemini-3-1-flash-image",
+      "google/gemini-3.1-flash-image",
+      "Gemini 3.1 Flash Image"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "image",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_image",
+    "benchmarks": [],
+    "data_note": "根据 OpenRouter 目录发现并登记，价格与能力信息待官方资料持续复核。"
+  },
+  {
+    "id": "google-gemini-3-pro-image",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Gemini 3 PRO Image",
+    "name_cn": "Gemini 3 PRO Image",
+    "model_id": "google/gemini-3-pro-image",
+    "one_liner_cn": "Google Gemini 图像生成模型，支持文本生图与图像编辑。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 12,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Image",
+      "Vision"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "图像生成与编辑模型"
+      },
+      "coding": {
+        "tier": "none",
+        "basis": "不适用于代码生成"
+      },
+      "agent": {
+        "tier": "low",
+        "basis": "支持多轮图像工作流"
+      },
+      "knowledge": {
+        "tier": "low",
+        "basis": "图像生成模型"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "支持多语言提示词"
+      }
+    },
+    "best_for": [
+      "图片生成",
+      "图片编辑"
+    ],
+    "avoid_for": [
+      "长文本推理"
+    ],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3-pro-image",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "last_verified_at": "2026-12-21",
+    "last_checked_at": "2026-12-21",
+    "aliases": [
+      "google-gemini-3-pro-image",
+      "google/gemini-3-pro-image",
+      "Gemini 3 PRO Image"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "image",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_image",
+    "benchmarks": [],
+    "data_note": "根据 OpenRouter 目录发现并登记，价格与能力信息待官方资料持续复核。"
+  },
+  {
+    "id": "google-gemini-nano-banana-3",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Nano Banana 3",
+    "name_cn": "Nano Banana 3",
+    "model_id": "google/gemini-nano-banana-3",
+    "one_liner_cn": "Google 新一代图像生成与编辑模型，支持多轮图像创作。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.5,
+    "output_price_per_mtok": 7.5,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Image",
+      "Vision"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "图像生成与编辑模型"
+      },
+      "coding": {
+        "tier": "none",
+        "basis": "不适用于代码生成"
+      },
+      "agent": {
+        "tier": "low",
+        "basis": "支持多轮图像工作流"
+      },
+      "knowledge": {
+        "tier": "low",
+        "basis": "图像生成模型"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "支持多语言提示词"
+      }
+    },
+    "best_for": [
+      "图片生成",
+      "图片编辑"
+    ],
+    "avoid_for": [
+      "长文本推理"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/google/gemini-nano-banana-3",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "last_verified_at": "2026-12-21",
+    "last_checked_at": "2026-12-21",
+    "aliases": [
+      "google-gemini-nano-banana-3",
+      "google/gemini-nano-banana-3",
+      "Nano Banana 3"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "image",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_image",
+    "benchmarks": [],
+    "data_note": "根据 OpenRouter 目录发现并登记，价格与能力信息待官方资料持续复核。"
+  },
+  {
     "id": "glm-4-7-flash",
     "family_id": "zhipu-glm",
     "provider_id": "zhipu-glm",
@@ -232,8 +602,8 @@
     "one_liner_cn": "智谱次旗舰，长程 Agent 与编码，性价比高。",
     "context_window": 204800,
     "max_output_tokens": 128000,
-    "input_price_per_mtok": 1.4,
-    "output_price_per_mtok": 4.4,
+    "input_price_per_mtok": 0.966,
+    "output_price_per_mtok": 3.036,
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
@@ -276,7 +646,7 @@
     "release_date": "2026",
     "source_url": "https://docs.z.ai/guides/overview/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-21",
     "aliases": [
       "glm-5.1",
       "智谱 GLM",
@@ -526,8 +896,8 @@
     "one_liner_cn": "智谱高性价比轻量模型，低成本高吞吐。",
     "context_window": 131072,
     "max_output_tokens": 96000,
-    "input_price_per_mtok": 0.13,
-    "output_price_per_mtok": 0.85,
+    "input_price_per_mtok": 0.2,
+    "output_price_per_mtok": 1.1,
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
@@ -566,7 +936,7 @@
     "release_date": "2026",
     "source_url": "https://docs.z.ai/guides/overview/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-21",
     "aliases": [
       "glm-4.5-air",
       "智谱 GLM",
@@ -4254,11 +4624,11 @@
     "name": "GLM-5.3",
     "name_cn": "GLM-5.3",
     "model_id": "glm-5-3",
-    "one_liner_cn": "智谱 2026-08 旗舰，MIT 开源权重；1M 上下文，长程编码与 Agent 能力达开源模型最优，输入 $1.4 / 输出 $4.4 每百万 token。",
+    "one_liner_cn": "智谱 2026-08 旗舰，MIT 开源权重；1M 上下文，长程编码与 Agent 能力达开源模型最优，输入 $0.0774 / 输出 $1.554 每百万 token。",
     "context_window": 1048576,
     "max_output_tokens": null,
-    "input_price_per_mtok": 0.0697,
-    "output_price_per_mtok": 1.4,
+    "input_price_per_mtok": 0.0774,
+    "output_price_per_mtok": 1.554,
     "currency": "USD",
     "vision_support": false,
     "open_weight": true,
@@ -4323,7 +4693,7 @@
     "last_verified_at": "2026-09-05",
     "price_model": "per_token",
     "benchmarks": [],
-    "verified_date": "2026-09-05"
+    "verified_date": "2026-12-21"
   },
   {
     "id": "google-gemini-3-8-flash",
@@ -4631,5 +5001,1096 @@
     "price_model": "per_token",
     "benchmarks": [],
     "verified_date": "2026-09-05"
+  },
+  {
+    "id": "deepseek-v4-1-flash",
+    "family_id": "deepseek-deepseek",
+    "provider_id": "deepseek",
+    "name": "DeepSeek V4.1 Flash",
+    "name_cn": "DeepSeek V4.1 Flash",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录；能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.3,
+    "output_price_per_mtok": 1.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": true,
+    "speed_tier": "fast",
+    "model_type": [
+      "Chat",
+      "Coding",
+      "Agent",
+      "Reasoning"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "推理接近 V4-Pro"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "编码接近 Pro，高性价比"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "简单 Agent 任务与 Pro 持平"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "世界知识领先开源"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "中英双语强"
+      }
+    },
+    "best_for": [
+      "coding",
+      "agent",
+      "low_cost",
+      "long_context"
+    ],
+    "avoid_for": [
+      "vision"
+    ],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash",
+    "verified": true,
+    "free": false,
+    "free_note": "",
+    "aliases": [
+      "deepseek-v4-1-flash",
+      "DeepSeek V4.1 Flash",
+      "deepseek/deepseek-v4.1-flash"
+    ],
+    "cost_tier": "cost_effective",
+    "role": "agent",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "verified_date": "2026-12-21",
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板，等待官方资料复核。"
+  },
+  {
+    "id": "qwen4-max",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen4 Max",
+    "name_cn": "通义千问 Qwen4-Max",
+    "model_id": "qwen/qwen4-max",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录；能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.425,
+    "output_price_per_mtok": 4.275,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": true,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "综合推理强，部分榜单仅次于 Fable 5"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "前端编程 CodeArena 全球第一，Terminal-Bench 2.1 86.6% 超 Opus 4.8"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "长程自主编码实测连续运行 16 天"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "世界知识强"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "中英双语强"
+      }
+    },
+    "best_for": [
+      "coding",
+      "agent",
+      "long_context",
+      "multimodal"
+    ],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/qwen/qwen4-max",
+    "verified": true,
+    "free": false,
+    "free_note": "",
+    "aliases": [
+      "qwen4-max",
+      "Qwen4 Max",
+      "通义千问 Qwen4-Max",
+      "qwen/qwen4-max"
+    ],
+    "cost_tier": "production",
+    "role": "agent",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "verified_date": "2026-12-21",
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板，等待官方资料复核。"
+  },
+  {
+    "id": "qwen4-35b-a3b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen4 35B A3B",
+    "name_cn": "通义千问 Qwen4-35B-A3B",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录；能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": 16000,
+    "input_price_per_mtok": 0.02,
+    "output_price_per_mtok": 0.15,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "fast",
+    "model_type": [
+      "Chat",
+      "Reasoning",
+      "Coding"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "通用推理。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "日常编码。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "工具调用。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "中文知识强。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "中英强。"
+      }
+    },
+    "best_for": [
+      "chat",
+      "low_cost",
+      "knowledge"
+    ],
+    "avoid_for": [
+      "image"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/qwen/qwen4-35b-a3b",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "free_note": "通义千问网页版免费；阿里云百炼 API 每模型赠免费额度",
+    "aliases": [
+      "qwen4-35b-a3b",
+      "Qwen4 35B A3B",
+      "通义千问 Qwen4-35B-A3B",
+      "qwen/qwen4-35b-a3b"
+    ],
+    "cost_tier": "cost_effective",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板，等待官方资料复核。"
+  },
+  {
+    "id": "glm-5-4",
+    "family_id": "zhipu-glm",
+    "provider_id": "zhipu-glm",
+    "name": "GLM-5.4",
+    "name_cn": "GLM-5.4",
+    "model_id": "z-ai/glm-5.4",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录；能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": 131000,
+    "input_price_per_mtok": 1.4,
+    "output_price_per_mtok": 4.4,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": true,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "开源 MoE，长上下文推理。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "编码强。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "多步工具编排。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "中文知识强。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "中英强。"
+      }
+    },
+    "best_for": [
+      "coding",
+      "agent",
+      "reasoning",
+      "local"
+    ],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/z-ai/glm-5.4",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "free_note": "智谱清言网页版免费；BigModel 开放平台赠免费额度",
+    "aliases": [
+      "glm-5-4",
+      "GLM-5.4",
+      "z-ai/glm-5.4"
+    ],
+    "cost_tier": "production",
+    "role": "reasoning",
+    "access_types": [
+      "official_api",
+      "open_source",
+      "self_host"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "repo_url": "https://huggingface.co/models?search=GLM-5",
+    "benchmarks": [],
+    "params": "未公开",
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板，等待官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-5-flash-lite",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Gemini 3.5 Flash Lite",
+    "name_cn": "Gemini 3.5 Flash Lite",
+    "model_id": "google/gemini-3.5-flash-lite",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录；能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": 66000,
+    "input_price_per_mtok": 0.3,
+    "output_price_per_mtok": 2.5,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "fast",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium-high",
+        "basis": "Flash 档推理中上。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "默认 agentic 编码模型。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "agentic + 编码规模场景。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "多模态。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言支持。"
+      }
+    },
+    "best_for": [
+      "coding",
+      "agent",
+      "low_cost"
+    ],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.5-flash-lite",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "free": false,
+    "free_note": "Gemini 提供限速率免费 API 层（Google AI Studio / 免费 API key）；按本站口径不计入「免费」筛选",
+    "aliases": [
+      "google-gemini-3-5-flash-lite",
+      "Gemini 3.5 Flash Lite",
+      "google/gemini-3.5-flash-lite"
+    ],
+    "cost_tier": "production",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板，等待官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-5-5",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Claude Opus 5.5",
+    "name_cn": "Claude Opus 5.5",
+    "model_id": "anthropic/claude-opus-5.5",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录；能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": 128000,
+    "input_price_per_mtok": 4,
+    "output_price_per_mtok": 20,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "moderate",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "复杂 agentic 编码。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "企业级编码。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "多步 agent 工作。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "知识截止 2026-05。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言支持。"
+      }
+    },
+    "best_for": [
+      "coding",
+      "agent",
+      "reasoning"
+    ],
+    "avoid_for": [
+      "low_cost"
+    ],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-5.5",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "aliases": [
+      "anthropic-claude-opus-5-5",
+      "Claude Opus 5.5",
+      "anthropic/claude-opus-5.5"
+    ],
+    "cost_tier": "production",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板，等待官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-3-astra",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "GPT-6.3 Astra",
+    "name_cn": "GPT-6.3 Astra",
+    "model_id": "openai/gpt-6.3-astra",
+    "one_liner_cn": "最新 OpenAI GPT 系列发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用 GPT 系列默认值，后续由官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": 128000,
+    "input_price_per_mtok": 8,
+    "output_price_per_mtok": 40,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "fast",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "官方推理档 xhigh；1M 上下文，复杂多步问题。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "官方定位编码与专业工作。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "支持 Computer use / 工具调用。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "知识截止 2025-12。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言支持。"
+      }
+    },
+    "best_for": [
+      "reasoning",
+      "coding",
+      "agent",
+      "long_context"
+    ],
+    "avoid_for": [
+      "low_cost"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.3-astra",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "aliases": [
+      "openai-gpt-6-3-astra",
+      "GPT-6.3 Astra",
+      "GPT-6.3 Astra",
+      "openai/gpt-6.3-astra"
+    ],
+    "cost_tier": "production",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用 GPT 系列模板。"
+  },
+  {
+    "id": "openai-gpt-6-2-astra",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "GPT-6.2 Astra",
+    "name_cn": "GPT-6.2 Astra",
+    "model_id": "openai/gpt-6.2-astra",
+    "one_liner_cn": "最新 OpenAI GPT 系列发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用 GPT 系列默认值，后续由官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": 128000,
+    "input_price_per_mtok": 8,
+    "output_price_per_mtok": 40,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "fast",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "官方推理档 xhigh；1M 上下文，复杂多步问题。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "官方定位编码与专业工作。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "支持 Computer use / 工具调用。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "知识截止 2025-12。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言支持。"
+      }
+    },
+    "best_for": [
+      "reasoning",
+      "coding",
+      "agent",
+      "long_context"
+    ],
+    "avoid_for": [
+      "low_cost"
+    ],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.2-astra",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "aliases": [
+      "openai-gpt-6-2-astra",
+      "GPT-6.2 Astra",
+      "GPT-6.2 Astra",
+      "openai/gpt-6.2-astra"
+    ],
+    "cost_tier": "production",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用 GPT 系列模板。"
+  },
+  {
+    "id": "openai-gpt-6-2-astra-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "GPT-6.2 Astra Pro",
+    "name_cn": "GPT-6.2 Astra Pro",
+    "model_id": "openai/gpt-6.2-astra-pro",
+    "one_liner_cn": "最新 OpenAI GPT 系列发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用 GPT 系列默认值，后续由官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": 128000,
+    "input_price_per_mtok": 8,
+    "output_price_per_mtok": 40,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": false,
+    "speed_tier": "fast",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "官方推理档 xhigh；1M 上下文，复杂多步问题。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "官方定位编码与专业工作。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "支持 Computer use / 工具调用。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "知识截止 2025-12。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言支持。"
+      }
+    },
+    "best_for": [
+      "reasoning",
+      "coding",
+      "agent",
+      "long_context"
+    ],
+    "avoid_for": [
+      "low_cost"
+    ],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.2-astra-pro",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "aliases": [
+      "openai-gpt-6-2-astra-pro",
+      "GPT-6.2 Astra Pro",
+      "GPT-6.2 Astra Pro",
+      "openai/gpt-6.2-astra-pro"
+    ],
+    "cost_tier": "production",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用 GPT 系列模板。"
+  },
+  {
+    "id": "kimi-k3-1-pro",
+    "family_id": "moonshot-kimi",
+    "provider_id": "moonshot-kimi",
+    "name": "Kimi K3.1 Pro",
+    "name_cn": "Kimi K3.1 Pro",
+    "model_id": "moonshotai/kimi-k3.1-pro",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": 64000,
+    "input_price_per_mtok": 0.2298,
+    "output_price_per_mtok": 8.991,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "通用推理。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "代码生成强。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "工具调用强。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "中文知识强。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "中英强。"
+      }
+    },
+    "best_for": [
+      "agent",
+      "coding",
+      "chat"
+    ],
+    "avoid_for": [
+      "image"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/moonshotai/kimi-k3.1-pro",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "free_note": "Kimi 网页版完全免费（长上下文）；API 新用户赠额度",
+    "aliases": [
+      "kimi-k3-1-pro",
+      "Kimi K3.1 Pro",
+      "Kimi K3.1 Pro",
+      "moonshotai/kimi-k3.1-pro"
+    ],
+    "cost_tier": "cost_effective",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板。"
+  },
+  {
+    "id": "minimax-minimax-m4",
+    "family_id": "minimax-minimax",
+    "provider_id": "minimax",
+    "name": "MiniMax M4",
+    "name_cn": "MiniMax M4",
+    "model_id": "minimax/minimax-m4",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": 65536,
+    "input_price_per_mtok": 0.8,
+    "output_price_per_mtok": 3.1,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "推理模式。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "日常编码。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "工具集成。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "通用知识。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "中英强。"
+      }
+    },
+    "best_for": [
+      "coding",
+      "agent",
+      "long_context"
+    ],
+    "avoid_for": [
+      "image"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/minimax/minimax-m4",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "free_note": "MiniMax 网页版免费；开放平台赠免费额度",
+    "aliases": [
+      "minimax-minimax-m4",
+      "MiniMax M4",
+      "MiniMax M4",
+      "minimax/minimax-m4"
+    ],
+    "cost_tier": "cost_effective",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板。"
+  },
+  {
+    "id": "mistral-large-4-0",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Large 4",
+    "name_cn": "Mistral Large 4",
+    "model_id": "mistralai/mistral-large-4-0",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": 32000,
+    "input_price_per_mtok": 0.7,
+    "output_price_per_mtok": 2.1,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": true,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium-high",
+        "basis": "旗舰推理中上。"
+      },
+      "coding": {
+        "tier": "medium-high",
+        "basis": "编码强。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "agentic。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "多语（EU）。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言强。"
+      }
+    },
+    "best_for": [
+      "knowledge",
+      "coding",
+      "agent"
+    ],
+    "avoid_for": [
+      "low_cost"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-large-4-0",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "aliases": [
+      "mistral-large-4-0",
+      "Mistral Large 4",
+      "Mistral Large 4",
+      "mistralai/mistral-large-4-0"
+    ],
+    "cost_tier": "cost_effective",
+    "role": "reasoning",
+    "access_types": [
+      "official_api",
+      "open_source",
+      "self_host"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "repo_url": "https://huggingface.co/mistralai",
+    "benchmarks": [],
+    "params": "未公开",
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板。"
+  },
+  {
+    "id": "mistral-5-flash",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral 5 Flash",
+    "name_cn": "Mistral 5 Flash",
+    "model_id": "mistralai/mistral-5-flash",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": 32000,
+    "input_price_per_mtok": 0.084,
+    "output_price_per_mtok": 0.24,
+    "currency": "USD",
+    "vision_support": true,
+    "open_weight": true,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat",
+      "Vision",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium-high",
+        "basis": "旗舰推理中上。"
+      },
+      "coding": {
+        "tier": "medium-high",
+        "basis": "编码强。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "agentic。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "多语（EU）。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言强。"
+      }
+    },
+    "best_for": [
+      "knowledge",
+      "coding",
+      "agent"
+    ],
+    "avoid_for": [
+      "low_cost"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-5-flash",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "aliases": [
+      "mistral-5-flash",
+      "Mistral 5 Flash",
+      "Mistral 5 Flash",
+      "mistralai/mistral-5-flash"
+    ],
+    "cost_tier": "cost_effective",
+    "role": "reasoning",
+    "access_types": [
+      "official_api",
+      "open_source",
+      "self_host"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "repo_url": "https://huggingface.co/mistralai",
+    "benchmarks": [],
+    "params": "未公开",
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板。"
+  },
+  {
+    "id": "xai-grok-4-7",
+    "family_id": "xai-grok",
+    "provider_id": "xai",
+    "name": "Grok 4.7",
+    "name_cn": "Grok 4.7",
+    "model_id": "x-ai/grok-4.7",
+    "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录，能力字段沿用同系列默认值，后续由官方资料复核。",
+    "context_window": 500000,
+    "max_output_tokens": 128000,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 6,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "fast",
+    "model_type": [
+      "Chat",
+      "Reasoning",
+      "Coding",
+      "Agent"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "high",
+        "basis": "旗舰推理。"
+      },
+      "coding": {
+        "tier": "high",
+        "basis": "编码强。"
+      },
+      "agent": {
+        "tier": "high",
+        "basis": "agentic 工具调用强。"
+      },
+      "knowledge": {
+        "tier": "high",
+        "basis": "实时 X 检索。"
+      },
+      "multilingual": {
+        "tier": "high",
+        "basis": "多语言。"
+      }
+    },
+    "best_for": [
+      "agent",
+      "reasoning",
+      "coding",
+      "long_context"
+    ],
+    "avoid_for": [
+      "low_cost"
+    ],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/x-ai/grok-4.7",
+    "verified": true,
+    "verified_date": "2026-12-21",
+    "free_note": "x.com 网页版 Grok 免费（API 付费）",
+    "aliases": [
+      "xai-grok-4-7",
+      "Grok 4.7",
+      "Grok 4.7",
+      "x-ai/grok-4.7"
+    ],
+    "cost_tier": "production",
+    "role": "reasoning",
+    "access_types": [
+      "official_api"
+    ],
+    "status": "active",
+    "data_quality_score": 65,
+    "data_source": "community",
+    "last_verified_at": "2026-12-21",
+    "price_model": "per_token",
+    "benchmarks": [],
+    "last_checked_at": "2026-12-21",
+    "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板。"
   }
 ]

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Phase 2/3 — 将 staging 差异开 PR（Phase 2）或有限自动合并（Phase 3）。
+// Phase 2/3 — 将 staging 差异自动提交或开 PR。
 //
 // 流程：
 //   1. 读 diff.json，汇总 字段变动 / 新增候选 / 疑似下架 / 失败源
@@ -11,7 +11,7 @@
 //      c) 仅新增候选/失败源 或 --issue-only：退化建 Issue 通知
 //      d) 全 0：跳过
 //
-// 默认 --dry-run：只打印预览。--create 真正执行。--auto-merge-safe 仅在 isSafeDiff 时生效（默认关）。
+// 默认 --dry-run：只打印预览。--create 真正执行。--auto-merge-all 允许 Actions 自动提交所有客观字段变动。
 // 安全网：free/定性字段始终不碰（apply_staging 拦截）；非安全 diff 绝不自动合 master。
 
 const { execSync } = require('child_process');
@@ -24,6 +24,7 @@ const CREATE = args.includes('--create');
 const DRY = !CREATE;
 const ISSUE_ONLY = args.includes('--issue-only');
 const AUTO_MERGE = args.includes('--auto-merge-safe');
+const AUTO_MERGE_ALL = args.includes('--auto-merge-all');
 
 // 安全字段集：仅价格 + 辅助（context/max_output）。release_date/status 变动需人审（可能隐含弃用）。
 const SAFE_FIELDS = new Set(['input_price_per_mtok', 'output_price_per_mtok', 'context_window', 'max_output_tokens']);
@@ -93,8 +94,9 @@ function main() {
   const body = fs.existsSync(reportPath) ? fs.readFileSync(reportPath, 'utf8') : '(无报告)';
 
   // ---- 安全自动合并路径（仅 --auto-merge-safe 且纯安全）----
-  if (AUTO_MERGE && safe.safe) {
-    console.log('\n模式: 安全自动合并 → 直接合入 master（绕过 PR）');
+  if (AUTO_MERGE && (safe.safe || (AUTO_MERGE_ALL && changes.length > 0))) {
+    console.log('\n模式: 自动合并 → 直接合入 master（仅通过 apply_staging 白名单）');
+    if (!safe.safe) console.log('提示: 本次包含超出安全阈值的客观字段变动，按工作流自动合入。');
     console.log('--- 正文预览（前 600 字）---');
     console.log(body.slice(0, 600) + (body.length > 600 ? '\n…(截断)' : ''));
     if (DRY) {
@@ -103,7 +105,8 @@ function main() {
     }
     sh('node scripts/apply_staging.cjs --apply');
     try {
-      sh('git add data/model_variants.json data/model_variants_extra.json && git commit -m "data(sync): ' + summary + ' [auto-merge-safe]"');
+      const tag = safe.safe ? 'auto-merge-safe' : 'auto-merge-all';
+      sh('git add data/model_variants.json data/model_variants_extra.json && git commit -m "data(sync): ' + summary + ' [' + tag + ']"');
     } catch {
       console.log('无 data/ 变更可提交，跳过。');
       return;

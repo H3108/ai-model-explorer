@@ -47,6 +47,11 @@ function main() {
       hit.rec[f.field] = f.new;
       applied[f.field] = 'applied';
     }
+    // 机器检查时间与人工确认的 verified_date / last_verified_at 保持不同语义。
+    if (Object.values(applied).some((v) => v === 'applied') && diff.generated_at) {
+      hit.rec.last_checked_at = diff.generated_at;
+      applied.last_checked_at = 'applied';
+    }
     plan.push({ id: c.id, file: hit.file, applied });
   }
 

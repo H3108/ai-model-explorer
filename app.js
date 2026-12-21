@@ -21,9 +21,11 @@ function renderFooterVerified() {
 // ---------- 数据 ----------
 async function loadData() {
   const files = ['providers', 'model_families', 'model_variants', 'tasks', 'recommendations', 'naming_guide']
+  // 数据文件由同步任务直接更新。禁止浏览器复用旧 JSON，避免部署后仍显示上一批模型。
+  const dataFetch = (url) => fetch(url, { cache: 'no-store' })
   const results = await Promise.allSettled(
     files.map((f) =>
-      fetch(`./data/${f}.json`).then((r) => {
+      dataFetch(`./data/${f}.json`).then((r) => {
         if (!r.ok) throw new Error(`${f}.json 加载失败 (${r.status})`)
         return r.json()
       }),
@@ -43,7 +45,7 @@ async function loadData() {
   // 合并增量模型（新增免费模型 / 网关模型）；加载失败不影响主站
   // 增量按 verified_date 倒序前置：新入库模型不再垫底，系列页默认表 / 厂商系列卡前 5 / 详情同系列前 4 三处默认顺序同步受益
   try {
-    const extra = await fetch('./data/model_variants_extra.json').then((r) => (r.ok ? r.json() : []))
+    const extra = await dataFetch('./data/model_variants_extra.json').then((r) => (r.ok ? r.json() : []))
     if (Array.isArray(extra) && extra.length) {
       const extraSorted = extra.slice().sort((a, b) => (b.verified_date || '').localeCompare(a.verified_date || ''))
       state.variants = extraSorted.concat(state.variants)
@@ -54,11 +56,11 @@ async function loadData() {
   // V4 数据层（独立实体）
   try {
     const [gw, sc, api, al, ver] = await Promise.all([
-      fetch('./data/gateways.json').then((r) => (r.ok ? r.json() : [])),
-      fetch('./data/scenarios.json').then((r) => (r.ok ? r.json() : [])),
-      fetch('./data/api_access.json').then((r) => (r.ok ? r.json() : [])),
-      fetch('./data/model_aliases.json').then((r) => (r.ok ? r.json() : [])),
-      fetch('./data/model_versions.json').then((r) => (r.ok ? r.json() : [])),
+      dataFetch('./data/gateways.json').then((r) => (r.ok ? r.json() : [])),
+      dataFetch('./data/scenarios.json').then((r) => (r.ok ? r.json() : [])),
+      dataFetch('./data/api_access.json').then((r) => (r.ok ? r.json() : [])),
+      dataFetch('./data/model_aliases.json').then((r) => (r.ok ? r.json() : [])),
+      dataFetch('./data/model_versions.json').then((r) => (r.ok ? r.json() : [])),
     ])
     state.gateways = Array.isArray(gw) ? gw : []
     state.scenarios = Array.isArray(sc) ? sc : []

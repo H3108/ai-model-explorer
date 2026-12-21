@@ -39,6 +39,11 @@ const OR_REVERSE = {
   'alibaba-qwen': { prefix: 'qwen/', ourPrefix: '' },
   'zhipu-glm': { prefix: 'z-ai/', ourPrefix: '' },
   'nvidia-nim': { prefix: 'nvidia/', ourPrefix: '' },
+  'moonshot-kimi': { prefix: 'moonshotai/', ourPrefix: '' },
+  minimax: { prefix: 'minimax/', ourPrefix: 'minimax-' },
+  mistral: { prefix: 'mistralai/', ourPrefix: '' },
+  xai: { prefix: 'x-ai/', ourPrefix: 'xai-' },
+  meta: { prefix: 'meta-llama/', ourPrefix: 'meta-' },
 };
 
 // LiteLLM：本站 provider_id（见 collectors/_litellm.js PROVIDER_MAP）
@@ -224,7 +229,16 @@ function writeCandidates(candidates) {
   const addedIds = [];
   for (const c of candidates) {
     const id = c.suggested_id;
-    if (byId.has(id)) continue; // 已存在（可能人工正在填）-> 不动
+    if (byId.has(id)) {
+      // 保留人工填写字段，同时记录重复发现次数，供自动登记阶段判定稳定性。
+      const current = byId.get(id);
+      current.seen_count = Number(current.seen_count || 0) + 1;
+      current.last_seen_at = new Date().toISOString().slice(0, 10);
+      if (c.context_window !== undefined) current.context_window = c.context_window;
+      if (c.input_price_per_mtok !== undefined) current.input_price_per_mtok = c.input_price_per_mtok;
+      if (c.output_price_per_mtok !== undefined) current.output_price_per_mtok = c.output_price_per_mtok;
+      continue;
+    }
     byId.set(id, {
       id,
       provider_id: c.provider_id,
@@ -238,6 +252,8 @@ function writeCandidates(candidates) {
       source_key: c.source_key,
       source_url: c.source_url,
       discovered_at: new Date().toISOString().slice(0, 10),
+      seen_count: 1,
+      last_seen_at: new Date().toISOString().slice(0, 10),
       status: 'pending', // pending -> ready(定性字段补齐) -> promoted(已入库)
     });
     addedIds.push(id);

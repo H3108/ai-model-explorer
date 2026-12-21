@@ -2,7 +2,7 @@
 // 跳过框架文件：_base / _registry / _config / _whitelist。
 import fs from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 import { BaseCollector } from './_base.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -13,7 +13,10 @@ export async function loadCollectors(dir) {
   const files = fs.readdirSync(base).filter((f) => f.endsWith('.js') && !SKIP.has(f));
   const found = [];
   for (const f of files) {
-    const mod = await import(path.join(base, f));
+    // Windows absolute paths such as `E:\\project\\...` are not valid ESM
+    // module specifiers. Convert every discovered collector to a file URL so
+    // the registry works on both Windows and POSIX hosts.
+    const mod = await import(pathToFileURL(path.join(base, f)).href);
     const C = mod.default || mod;
     if (C && typeof C === 'function' && C.prototype instanceof BaseCollector) found.push(C);
   }

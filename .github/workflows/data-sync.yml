@@ -1,23 +1,23 @@
 name: Data Sync
 
-# Phase 2/3/4/5 —— 自动开 PR + 受限安全自动合并 + 13 家厂商 + 健康监控 + 新模型发现 + 自动部署
+# Phase 2/3/4/5 —— 自动数据提交 + 健康监控 + 新模型发现 + 自动部署
 # 行为：
 #   1) 跑启用源 Collector（13 家）→ Schema 校验 → 差异报告 → 健康监控报告
 #   2) 新模型发现（Discovery）：从 OpenRouter + LiteLLM 拉全量型号，反向比对本站，
 #      把「站外有、站内没有」的候选写入 data/model_candidates.json（仅客观字段），
-#      若有新增候选则开/更新一条滚动 Issue 提醒人工补定性字段并入库。
+#      首次发现进入候选区，连续两次发现的稳定型号由 Actions 自动登记，仍保留待复核说明。
 #      —— 这解决了「官方发了新模型（如 GLM-5.3）但本站查不到」的架构缺口。
 #   3) 差异处理（默认自动闭环）：
-#      - 定时（每周一）与手动触发：diff 判为「纯安全变动」→ 直接合入 master，push 自动触发 deploy job 上线；
-#      - 非安全变动（含新增候选 / 疑似下架 / 失败源 / 非白名单字段 / 价格幅度 >50%）→ 开 PR 等人工 review。
+#      - 定时（每日）与手动触发：diff 判为「纯安全变动」→ 直接合入 master，push 自动触发 deploy job 上线；
+#      - 采集到的客观字段统一由 Actions 直接提交，异常和疑似下架通过 Issue 告警。
 #      安全判定见 scripts/stage_pr.cjs isSafeDiff。
 #   4) 监控发现 error 级告警 → 建「健康告警」Issue（数据诚信问题，如 free 标注与官方定价冲突）
 #   5) push 到 master（自动合并后）或手动勾选 deploy → 自动 rsync 部署到海外服务器（闭环）
-# 关键约束：free / 定性字段始终不碰（apply_staging 已拦截）；自动合并仅覆盖价格 / context / max_output 白名单字段；
-#          新模型候选的客观字段来自聚合源，定性字段必须人工补（人审），脚本不杜撰。
+# 关键约束：free 字段始终不碰（apply_staging 已拦截）；现有型号自动合入只覆盖价格 / context / max_output 白名单字段；
+#          自动登记的新型号明确标注待复核，能力字段使用保守默认值。
 on:
   schedule:
-    - cron: '23 3 * * 1'          # 每周一 03:23 UTC（避开整点，非每日）
+    - cron: '23 3 * * *'          # 每日 03:23 UTC（避开整点）
   push:
     branches: [master]            # 合并/安全合并后触发自动部署（闭环）
   workflow_dispatch:
@@ -27,13 +27,17 @@ on:
         type: boolean
         default: false
       auto_merge_safe:
-        description: '安全自动合并：仅当 diff 纯为价格/辅助字段变动时直接合 master（默认关，需人审时留 false）'
+        description: '安全自动合并：仅当 diff 纯为价格/辅助字段变动时直接合 master'
         type: boolean
-        default: false
+        default: true
       deploy:
         description: '采集后直接部署到海外服务器（需配置 DEPLOY_HOST 等 secret）'
         type: boolean
         default: false
+
+concurrency:
+  group: model-data-sync
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -53,6 +57,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: 安装开发依赖
+        run: npm install --ignore-scripts
+
       - name: 运行 Collectors（启用源，含 Cloudflare / HuggingFace）
         run: node scripts/run_collectors.cjs
 
@@ -70,9 +77,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          node -e "const h=require('./data/.staging/health.json');process.exit(h.summary.error>0?0:1)" && \
-          gh issue create --title "数据健康告警 $(date +%F)" \
-            --body "$(cat data/.staging/HEALTH_REPORT.md)" || true
+          if node -e "const h=require('./data/.staging/health.json');process.exit(h.summary.error>0?0:1)"; then
+            BODY=$(cat data/.staging/HEALTH_REPORT.md)
+            EXIST=$(gh issue list --state open --json number,title --jq '.[] | select(.title | contains("数据健康告警")) | .number' 2>/dev/null | head -n1 || true)
+            if [ -n "$EXIST" ]; then
+              gh issue comment "$EXIST" --body "$BODY"
+            else
+              gh issue create --title "数据健康告警" --body "$BODY"
+            fi
+          fi
 
       - name: 新模型发现（Discovery）
         if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
@@ -94,12 +107,27 @@ jobs:
           fi
           # 开/更新一条滚动 Issue 提醒人工补定性字段并入库
           BODY=$(node -e "const j=require('./data/.staging/new_candidates.json');console.log('以下 '+j.added.length+' 个新模型已加入候选中转区（data/model_candidates.json，status=pending），需人工补定性字段（name_cn / one_liner_cn / capabilities 五维等）后执行 \`node scripts/promote_candidates.cjs\` 入库：\n\n- '+j.added.map(x=>'\`'+x+'\`').join('\n- '))")
-          EXIST=$(gh issue list --state open --jq 'map(select(.title | contains("新模型待人工补录")))[0].number' 2>/dev/null || true)
+          EXIST=$(gh issue list --state open --json number,title --jq '.[] | select(.title | contains("新模型待人工补录")) | .number' 2>/dev/null | head -n1 || true)
           if [ -n "$EXIST" ]; then
             gh issue comment "$EXIST" --body "$BODY"
           else
             gh issue create --title "🆕 新模型待人工补录" --body "$BODY"
           fi
+
+      - name: 自动登记重复发现型号
+        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node scripts/auto_promote_candidates.cjs --limit 8
+          COUNT=$(node -e "console.log(require('./data/.staging/auto_promoted.json').promoted.length)")
+          if [ "$COUNT" = "0" ]; then echo "没有达到重复发现阈值的型号"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
+          git add data/model_candidates.json data/model_variants_extra.json
+          git commit -m "data(auto): 自动登记 ${COUNT} 个重复发现型号 [skip ci]"
+          git push
 
       - name: 配置 git 身份与远端（stage_pr commit/push 需要，早于自动开 PR 步骤）
         if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
@@ -114,7 +142,7 @@ jobs:
         if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: node scripts/stage_pr.cjs --create ${{ (github.event_name == 'schedule' || inputs.auto_merge_safe == true) && '--auto-merge-safe' || '' }}
+        run: node scripts/stage_pr.cjs --create --auto-merge-safe --auto-merge-all
 
       - name: 仅报告模式（dry_run，不开 PR）
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && success() }}
@@ -142,6 +170,16 @@ jobs:
           else
             git commit -m "chore: update monitor state [skip ci]" && git push
           fi
+
+      - name: 保存同步报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: data-sync-${{ github.run_id }}
+          path: |
+            data/.staging/*.md
+            data/.staging/*.json
+          if-no-files-found: ignore
 
   deploy:
     needs: [collect]

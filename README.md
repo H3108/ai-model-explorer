@@ -61,9 +61,9 @@
 
 ## 数据来源与口径
 
-数据全部以规范化 JSON 形式存放在 `data/`，**已联网核实**，每个型号带 `source_url` 与 `verified_date`。
+数据全部以规范化 JSON 形式存放在 `data/`，每个型号带 `source_url` 与 `verified_date`。官方源和聚合源会在数据来源字段中区分。
 
-- **规模**：118 个型号（主表 59 + 增量表 59）、32 个厂商、44 个模型系列、14 个任务维度。
+- **规模**：143 个型号（主表 59 + 增量表 84）、35 个厂商、45 个模型系列、14 个任务维度。
 - **真实性约束**：厂商官方未公开或无法确认的值保留 `null`，**不编造、不估算**；价格未知时不会得出「最便宜」之类的虚假结论。
 - **「免费」口径（重要）**：本站「免费」严格指「真·免费 API key 调用」——免信用卡、可程序化调用、官方稳定免费层。以下**不计入**「免费」：
   - 仅网页 / Playground 免费（无 API）
@@ -109,9 +109,12 @@
 由于页面通过 `fetch` 加载 JSON，需使用本地静态服务器（直接 `file://` 打开会因 CORS 失败）。
 
 ```bash
+# 安装开发期测试依赖（运行时仍是纯静态、零后端）
+npm install
+
 # 方式一：Python 内置服务器（推荐，零安装）
 cd <REPO_ROOT>
-python3 -m http.server 8848
+python -m http.server 8848
 # 打开 http://localhost:8848
 
 # 方式二：Node 静态服务器
@@ -175,11 +178,11 @@ ai-model-explorer/
 # 1) 规范化数据校验（Node，无需依赖）
 node scripts/validate_normalized.cjs
 
-# 2) 渲染冒烟测试（需 jsdom；通过 NODE_PATH 指定依赖目录）
-NODE_PATH=<node_modules 路径> node scripts/smoke_render.cjs
+# 2) 渲染冒烟测试（jsdom 已声明为开发依赖）
+npm test
 
 # 3) 数据质量检查（Python）
-python3 scripts/model_quality_check.py
+python scripts/model_quality_check.py
 ```
 
 ### 核验日期
@@ -200,6 +203,16 @@ node scripts/bump_verified.cjs --all --date 2026-08-10
 
 `validate_normalized.cjs` 会扫描源码，一旦发现有人把日期写回视图或 HTML 就直接报错，
 防止代码里的日期与真实数据脱节。
+
+### GitHub Actions 自动同步
+
+`.github/workflows/data-sync.yml` 每日运行一次模型采集。流程会依次执行 Schema 校验、字段差异、健康监控和新模型发现。
+
+- 价格、上下文等客观字段进入差异报告，由 Actions 自动提交到 master
+- 新模型首轮写入 `data/model_candidates.json`，连续两次被发现后由 Actions 自动登记到增量数据
+- 疑似下架、免费标记冲突和连续失败会创建 Issue
+- 每次同步的报告会保存为 GitHub Actions artifact
+- 可以从 Actions 页面手动触发，并选择只报告、自动合并安全变动或部署
 
 ---
 

@@ -5,12 +5,12 @@
   "type": "module",
   "description": "AI Model Explorer — 不需要懂模型，也能找到适合任务的 AI 模型。纯静态、零依赖、零构建。",
   "scripts": {
-    "dev": "python3 -m http.server 8848",
-    "server": "python3 -m http.server 8848",
+    "dev": "python -m http.server 8848",
+    "server": "python -m http.server 8848",
     "check": "node scripts/validate_normalized.cjs",
     "test": "node scripts/smoke_render.cjs",
     "e2e": "node scripts/e2e.cjs",
-    "quality": "python3 scripts/model_quality_check.py",
+    "quality": "python scripts/model_quality_check.py",
     "review": "node scripts/gen_data_review.cjs",
     "verified": "node scripts/bump_verified.cjs --check",
     "verified:bump": "node scripts/bump_verified.cjs",
@@ -34,5 +34,8 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
   }
 }

@@ -87,16 +87,27 @@ function defaultHttp() {
   return {
     async get(url, opts = {}) {
       const timeoutMs = opts.timeoutMs || 15000;
-      const ctrl = new AbortController();
-      const timer = setTimeout(() => ctrl.abort(), timeoutMs);
-      try {
-        const res = await fetch(url, { signal: ctrl.signal, headers: opts.headers || {} });
-        if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
-        const ct = res.headers.get('content-type') || '';
-        if (ct.includes('application/json')) return await res.json();
-        return await res.text();
-      } finally {
-        clearTimeout(timer);
+      const retries = opts.retries ?? 2;
+      for (let attempt = 0; ; attempt++) {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+        try {
+          const res = await fetch(url, { signal: ctrl.signal, headers: opts.headers || {} });
+          if (!res.ok) {
+            const error = new Error(`HTTP ${res.status} ${res.statusText}`);
+            error.retryable = res.status === 429 || res.status >= 500;
+            throw error;
+          }
+          const ct = res.headers.get('content-type') || '';
+          if (ct.includes('application/json')) return await res.json();
+          return await res.text();
+        } catch (error) {
+          const retryable = error.retryable || error.name === 'AbortError' || error instanceof TypeError;
+          if (!retryable || attempt >= retries) throw error;
+          await new Promise((resolve) => setTimeout(resolve, 250 * (2 ** attempt)));
+        } finally {
+          clearTimeout(timer);
+        }
       }
     },
   };

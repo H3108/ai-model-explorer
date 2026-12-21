@@ -4,9 +4,9 @@ on:
   push:
     branches: [master, main]
   pull_request:
-  # 数据更新自动化：每周一 09:17 跑一次数据质量复核（仅提示，不阻断 push）
+  # 数据更新自动化：每日 09:17 跑一次数据质量复核（仅提示，不阻断 push）
   schedule:
-    - cron: '17 9 * * 1'
+    - cron: '17 9 * * *'
 
 jobs:
   check:
@@ -19,6 +19,9 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install development dependencies
+        run: npm install --ignore-scripts
+
       - name: Syntax check app.js + src modules
         run: |
           node --check app.js
@@ -28,6 +31,9 @@ jobs:
 
       - name: Validate normalized data (zero-dependency)
         run: node scripts/validate_normalized.cjs
+
+      - name: Smoke render
+        run: npm test
 
   data-quality:
     # 仅定时任务运行；push/PR 不触发，避免阻塞合入
