@@ -3276,10 +3276,10 @@
     "name_cn": "Mistral Small 24B · NVIDIA NIM",
     "model_id": "mistralai/mistral-small-24b-instruct-2501",
     "one_liner_cn": "NVIDIA NIM 免费托管 Mistral Small 24B。",
-    "context_window": 32000,
+    "context_window": 32768,
     "max_output_tokens": 8192,
-    "input_price_per_mtok": 0,
-    "output_price_per_mtok": 0,
+    "input_price_per_mtok": 0.05,
+    "output_price_per_mtok": 0.08,
     "currency": "USD",
     "vision_support": false,
     "open_weight": true,
@@ -3341,7 +3341,8 @@
     "price_model": "per_token",
     "repo_url": "https://huggingface.co/models?search=Mistral%20Small%2024B%20(NIM)",
     "benchmarks": [],
-    "params": "24B"
+    "params": "24B",
+    "last_checked_at": "2026-12-22"
   },
   {
     "id": "nvidia-nim-deepseek-r1",
@@ -3574,8 +3575,8 @@
     "one_liner_cn": "NVIDIA NIM 免费托管 Microsoft Phi-4。",
     "context_window": 16384,
     "max_output_tokens": 4096,
-    "input_price_per_mtok": 0,
-    "output_price_per_mtok": 0,
+    "input_price_per_mtok": 0.07,
+    "output_price_per_mtok": 0.14,
     "currency": "USD",
     "vision_support": false,
     "open_weight": true,
@@ -3636,7 +3637,8 @@
     "price_model": "per_token",
     "repo_url": "https://huggingface.co/models?search=Phi-4%20(NIM)",
     "benchmarks": [],
-    "params": "14B"
+    "params": "14B",
+    "last_checked_at": "2026-12-22"
   },
   {
     "id": "nvidia-nim-gemma-2-9b",
@@ -4552,8 +4554,8 @@
     "one_liner_cn": "智谱 2026-08 多模态（文/图/视频）开源旗舰，320B/18B 底座、1M 上下文；价格约为旗舰 1/10，适合低成本多模态 Agent 与编码。",
     "context_window": 1048576,
     "max_output_tokens": null,
-    "input_price_per_mtok": 0.042,
-    "output_price_per_mtok": 0.184,
+    "input_price_per_mtok": 0.11,
+    "output_price_per_mtok": 0.6,
     "currency": "USD",
     "vision_support": true,
     "open_weight": true,
@@ -4615,7 +4617,8 @@
     "last_verified_at": "2026-09-05",
     "price_model": "per_token",
     "benchmarks": [],
-    "verified_date": "2026-09-05"
+    "verified_date": "2026-09-05",
+    "last_checked_at": "2026-12-22"
   },
   {
     "id": "glm-5-3",
@@ -5012,8 +5015,8 @@
     "one_liner_cn": "最新发现型号，价格与上下文来自 OpenRouter 目录；能力字段沿用同系列默认值，后续由官方资料复核。",
     "context_window": 1048576,
     "max_output_tokens": null,
-    "input_price_per_mtok": 0.3,
-    "output_price_per_mtok": 1.2,
+    "input_price_per_mtok": 0.13,
+    "output_price_per_mtok": 0.59,
     "currency": "USD",
     "vision_support": false,
     "open_weight": true,
@@ -5077,7 +5080,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "verified_date": "2026-12-21",
-    "last_checked_at": "2026-12-21",
+    "last_checked_at": "2026-12-22",
     "data_note": "通过 OpenRouter 新模型发现流程自动登记，能力字段沿用同系列模板，等待官方资料复核。"
   },
   {

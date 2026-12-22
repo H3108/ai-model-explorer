@@ -88,7 +88,7 @@ jobs:
           fi
 
       - name: 新模型发现（Discovery）
-        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
+        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/master')) && !inputs.dry_run && success() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -115,7 +115,7 @@ jobs:
           fi
 
       - name: 自动登记重复发现型号
-        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
+        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/master')) && !inputs.dry_run && success() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -130,7 +130,7 @@ jobs:
           git push
 
       - name: 配置 git 身份与远端（stage_pr commit/push 需要，早于自动开 PR 步骤）
-        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
+        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/master')) && !inputs.dry_run && success() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -139,7 +139,7 @@ jobs:
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git"
 
       - name: 自动开 PR / 安全自动合并
-        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && !inputs.dry_run && success() }}
+        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/master')) && !inputs.dry_run && success() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/stage_pr.cjs --create --auto-merge-safe --auto-merge-all
@@ -157,7 +157,7 @@ jobs:
         run: gh issue create --title "数据同步异常 $(date +%F)" --body "见 run log" || true
 
       - name: 提交监控状态（跨次持久化连续失败计数）
-        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && success() }}
+        if: ${{ (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.ref == 'refs/heads/master')) && success() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

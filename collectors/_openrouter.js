@@ -56,17 +56,22 @@ export async function getOpenRouterModels() {
   }
 }
 
-function getOurModelIds(providerId) {
-  const ids = [];
+function getOurModelRecords(providerId) {
+  const records = [];
   for (const f of ['data/model_variants.json', 'data/model_variants_extra.json']) {
     const p = path.join(ROOT, f);
     if (!fs.existsSync(p)) continue;
     let data;
     try { data = JSON.parse(fs.readFileSync(p, 'utf8')); } catch { continue; }
     const list = Array.isArray(data) ? data : (data.model_variants || data.variants || []);
-    for (const m of list) if (m.provider_id === providerId) ids.push(m.id);
+    for (const m of list) {
+      if (m.provider_id !== providerId) continue;
+      const sourceIds = [m.model_id, ...(Array.isArray(m.aliases) ? m.aliases : [])]
+        .filter((value) => typeof value === 'string' && value.includes('/'));
+      records.push({ id: m.id, sourceIds: [...new Set(sourceIds)] });
+    }
   }
-  return ids;
+  return records;
 }
 
 function perMtok(v) {
@@ -83,13 +88,16 @@ export async function collectFromOpenRouter(providerId) {
   const models = await getOpenRouterModels();
   const byId = new Map(models.map((m) => [String(m.id).toLowerCase(), m]));
   const patches = [];
-  for (const ourId of getOurModelIds(providerId)) {
-    const orId = norm(ourId);
-    if (!orId) continue; // 本源无该型号的安全精确对应（如 deepseek-coder、nvidia-nim 旧系列）-> 跳过，绝不猜测
+  for (const record of getOurModelRecords(providerId)) {
+    // 优先采用数据中已经保存的完整源 ID，避免图片模型、预览版和变体因命名规则差异漏采。
+    // 没有完整源 ID 时才使用内部 ID 的严格归一化规则，最终始终要求精确匹配。
+    const candidates = [...record.sourceIds, norm(record.id)].filter(Boolean);
+    const orId = candidates.find((candidate) => byId.has(candidate.toLowerCase()));
+    if (!orId) continue;
     const m = byId.get(orId.toLowerCase());
     if (!m) continue; // 精确匹配不上 -> 跳过（版本漂移/未覆盖），绝不猜测
     patches.push({
-      id: ourId,
+      id: record.id,
       input_price_per_mtok: perMtok(m.pricing && m.pricing.prompt),
       output_price_per_mtok: perMtok(m.pricing && m.pricing.completion),
       context_window: toInt(m.context_length),
