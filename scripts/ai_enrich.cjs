@@ -16,7 +16,7 @@ const argv = process.argv.slice(2)
 const limit = Number(argv[argv.indexOf('--limit') + 1]) || 24
 const dry = argv.includes('--dry-run')
 const TIERS = ['low', 'medium', 'high', 'top']
-const SPEEDS = ['slow', 'medium', 'fast', 'very_fast']
+const SPEEDS = ['slow', 'medium', 'fast', 'fastest']
 const TODAY = new Date().toISOString().slice(0, 10)
 
 if (!BASE || !KEY) { console.error('缺 ENRICH_API_BASE / ENRICH_API_KEY'); process.exit(1) }
@@ -28,7 +28,7 @@ const needsEnrich = (m) =>
 async function enrichOne(m) {
   const prompt = `你是 AI 模型数据编辑。根据型号信息补定性字段，只输出 JSON，不要解释。
 型号：${m.name}（${m.model_id}），厂商 ${m.provider_id}，上下文 ${m.context_window}，价格 $${m.input_price_per_mtok}/$${m.output_price_per_mtok} 每M tokens，类型 ${(m.model_type || []).join('/')}。
-输出格式：{"name_cn":"中文名（保留英文型号名）","one_liner_cn":"一句话中文定位，30字内，不夸大","speed_tier":"slow|medium|fast|very_fast","capabilities":{"reasoning":{"tier":"low|medium|high|top","basis":"依据一句话"},"coding":{...},"agent":{...},"knowledge":{...},"multilingual":{...}},"best_for":["场景1","场景2"],"avoid_for":["场景1"]}
+输出格式：{"name_cn":"中文名（保留英文型号名）","one_liner_cn":"一句话中文定位，30字内，不夸大","speed_tier":"slow|medium|fast|fastest","capabilities":{"reasoning":{"tier":"low|medium|high|top","basis":"依据一句话"},"coding":{...},"agent":{...},"knowledge":{...},"multilingual":{...}},"best_for":["场景1","场景2"],"avoid_for":["场景1"]}
 不确定的能力档位宁可保守（medium），不要编造 benchmark 数字。`
   const res = await fetch(`${BASE}/chat/completions`, {
     method: 'POST',

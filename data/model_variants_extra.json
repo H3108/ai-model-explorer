@@ -6340,7 +6340,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -6418,7 +6418,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -8181,7 +8181,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -8258,7 +8258,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -8334,7 +8334,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -9090,7 +9090,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -9167,7 +9167,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -9398,7 +9398,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
@@ -9475,7 +9475,7 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "very_fast",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
