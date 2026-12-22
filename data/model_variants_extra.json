@@ -10534,5 +10534,1661 @@
     "benchmarks": [],
     "auto_promoted": true,
     "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "kimi-k2-6",
+    "family_id": "moonshot-kimi",
+    "provider_id": "moonshot-kimi",
+    "name": "Kimi K2 6",
+    "name_cn": "Kimi K2 6",
+    "model_id": "moonshotai/kimi-k2.6",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.65,
+    "output_price_per_mtok": 3.41,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/moonshotai/kimi-k2.6",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "kimi-k2-6",
+      "Kimi K2 6",
+      "moonshotai/kimi-k2.6"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "kimi-k2-7-code",
+    "family_id": "moonshot-kimi",
+    "provider_id": "moonshot-kimi",
+    "name": "Kimi K2 7 Code",
+    "name_cn": "Kimi K2 7 Code",
+    "model_id": "moonshotai/kimi-k2.7-code",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.63,
+    "output_price_per_mtok": 3.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/moonshotai/kimi-k2.7-code",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "kimi-k2-7-code",
+      "Kimi K2 7 Code",
+      "moonshotai/kimi-k2.7-code"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "meta-llama-3-1-70b-instruct",
+    "family_id": "meta-llama",
+    "provider_id": "meta",
+    "name": "Meta Llama 3 1 70b Instruct",
+    "name_cn": "Meta Llama 3 1 70b Instruct",
+    "model_id": "meta-llama/llama-3.1-70b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.72,
+    "output_price_per_mtok": 0.72,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/meta-llama/llama-3.1-70b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "meta-llama-3-1-70b-instruct",
+      "Meta Llama 3 1 70b Instruct",
+      "meta-llama/llama-3.1-70b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "meta-llama-3-1-8b-instruct",
+    "family_id": "meta-llama",
+    "provider_id": "meta",
+    "name": "Meta Llama 3 1 8b Instruct",
+    "name_cn": "Meta Llama 3 1 8b Instruct",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.05,
+    "output_price_per_mtok": 0.08,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/meta-llama/llama-3.1-8b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "meta-llama-3-1-8b-instruct",
+      "Meta Llama 3 1 8b Instruct",
+      "meta-llama/llama-3.1-8b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "meta-llama-3-2-3b-instruct",
+    "family_id": "meta-llama",
+    "provider_id": "meta",
+    "name": "Meta Llama 3 2 3b Instruct",
+    "name_cn": "Meta Llama 3 2 3b Instruct",
+    "model_id": "meta-llama/llama-3.2-3b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.05,
+    "output_price_per_mtok": 0.33,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/meta-llama/llama-3.2-3b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "meta-llama-3-2-3b-instruct",
+      "Meta Llama 3 2 3b Instruct",
+      "meta-llama/llama-3.2-3b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "meta-llama-3-3-70b-instruct",
+    "family_id": "meta-llama",
+    "provider_id": "meta",
+    "name": "Meta Llama 3 3 70b Instruct",
+    "name_cn": "Meta Llama 3 3 70b Instruct",
+    "model_id": "meta-llama/llama-3.3-70b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.59,
+    "output_price_per_mtok": 0.79,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/meta-llama/llama-3.3-70b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "meta-llama-3-3-70b-instruct",
+      "Meta Llama 3 3 70b Instruct",
+      "meta-llama/llama-3.3-70b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "meta-llama-guard-4-12b",
+    "family_id": "meta-llama",
+    "provider_id": "meta",
+    "name": "Meta Llama Guard 4 12b",
+    "name_cn": "Meta Llama Guard 4 12b",
+    "model_id": "meta-llama/llama-guard-4-12b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 163840,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.18,
+    "output_price_per_mtok": 0.18,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/meta-llama/llama-guard-4-12b",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "meta-llama-guard-4-12b",
+      "Meta Llama Guard 4 12b",
+      "meta-llama/llama-guard-4-12b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "minimax-minimax-m2-5",
+    "family_id": "minimax-minimax",
+    "provider_id": "minimax",
+    "name": "Minimax Minimax M2 5",
+    "name_cn": "Minimax Minimax M2 5",
+    "model_id": "minimax/minimax-m2.5",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 65536,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.3,
+    "output_price_per_mtok": 1.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/minimax/minimax-m2.5",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "minimax-minimax-m2-5",
+      "Minimax Minimax M2 5",
+      "minimax/minimax-m2.5"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "minimax-minimax-m2-7",
+    "family_id": "minimax-minimax",
+    "provider_id": "minimax",
+    "name": "Minimax Minimax M2 7",
+    "name_cn": "Minimax Minimax M2 7",
+    "model_id": "minimax/minimax-m2.7",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 196608,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.6,
+    "output_price_per_mtok": 1.8,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/minimax/minimax-m2.7",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "minimax-minimax-m2-7",
+      "Minimax Minimax M2 7",
+      "minimax/minimax-m2.7"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "minimax-minimax-m3",
+    "family_id": "minimax-minimax",
+    "provider_id": "minimax",
+    "name": "Minimax Minimax M3",
+    "name_cn": "Minimax Minimax M3",
+    "model_id": "minimax/minimax-m3",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.3,
+    "output_price_per_mtok": 1.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/minimax/minimax-m3",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "minimax-minimax-m3",
+      "Minimax Minimax M3",
+      "minimax/minimax-m3"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "minimax-minimax-m3-1-flash",
+    "family_id": "minimax-minimax",
+    "provider_id": "minimax",
+    "name": "Minimax Minimax M3 1 Flash",
+    "name_cn": "Minimax Minimax M3 1 Flash",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.15,
+    "output_price_per_mtok": 0.6,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/minimax/minimax-m3.1-flash",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "minimax-minimax-m3-1-flash",
+      "Minimax Minimax M3 1 Flash",
+      "minimax/minimax-m3.1-flash"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "ministral-14b-2512",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Ministral 14b 2512",
+    "name_cn": "Ministral 14b 2512",
+    "model_id": "mistralai/ministral-14b-2512",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.2,
+    "output_price_per_mtok": 0.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/ministral-14b-2512",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "ministral-14b-2512",
+      "Ministral 14b 2512",
+      "mistralai/ministral-14b-2512"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "ministral-3b-2512",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Ministral 3b 2512",
+    "name_cn": "Ministral 3b 2512",
+    "model_id": "mistralai/ministral-3b-2512",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.1,
+    "output_price_per_mtok": 0.1,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/ministral-3b-2512",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "ministral-3b-2512",
+      "Ministral 3b 2512",
+      "mistralai/ministral-3b-2512"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "ministral-8b-2512",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Ministral 8b 2512",
+    "name_cn": "Ministral 8b 2512",
+    "model_id": "mistralai/ministral-8b-2512",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.15,
+    "output_price_per_mtok": 0.15,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/ministral-8b-2512",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "ministral-8b-2512",
+      "Ministral 8b 2512",
+      "mistralai/ministral-8b-2512"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-5-nano",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral 5 Nano",
+    "name_cn": "Mistral 5 Nano",
+    "model_id": "mistralai/mistral-5-nano",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.042,
+    "output_price_per_mtok": 0.12,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-5-nano",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-5-nano",
+      "Mistral 5 Nano",
+      "mistralai/mistral-5-nano"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-large-2512",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Large 2512",
+    "name_cn": "Mistral Large 2512",
+    "model_id": "mistralai/mistral-large-2512",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.5,
+    "output_price_per_mtok": 1.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-large-2512",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-large-2512",
+      "Mistral Large 2512",
+      "mistralai/mistral-large-2512"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-medium-3-5",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Medium 3 5",
+    "name_cn": "Mistral Medium 3 5",
+    "model_id": "mistralai/mistral-medium-3-5",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.5,
+    "output_price_per_mtok": 7.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-medium-3-5",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-medium-3-5",
+      "Mistral Medium 3 5",
+      "mistralai/mistral-medium-3-5"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-nemo",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Nemo",
+    "name_cn": "Mistral Nemo",
+    "model_id": "mistralai/mistral-nemo",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.029,
+    "output_price_per_mtok": 0.03,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-nemo",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-nemo",
+      "Mistral Nemo",
+      "mistralai/mistral-nemo"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-small-24b-instruct-2501",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Small 24b Instruct 2501",
+    "name_cn": "Mistral Small 24b Instruct 2501",
+    "model_id": "mistralai/mistral-small-24b-instruct-2501",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 32768,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.05,
+    "output_price_per_mtok": 0.08,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-small-24b-instruct-2501",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-small-24b-instruct-2501",
+      "Mistral Small 24b Instruct 2501",
+      "mistralai/mistral-small-24b-instruct-2501"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-small-2603",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Small 2603",
+    "name_cn": "Mistral Small 2603",
+    "model_id": "mistralai/mistral-small-2603",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.15,
+    "output_price_per_mtok": 0.6,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-small-2603",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-small-2603",
+      "Mistral Small 2603",
+      "mistralai/mistral-small-2603"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-small-3-1-24b-instruct",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Small 3 1 24b Instruct",
+    "name_cn": "Mistral Small 3 1 24b Instruct",
+    "model_id": "mistralai/mistral-small-3.1-24b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 128000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.351,
+    "output_price_per_mtok": 0.555,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-small-3.1-24b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-small-3-1-24b-instruct",
+      "Mistral Small 3 1 24b Instruct",
+      "mistralai/mistral-small-3.1-24b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "mistral-small-3-2-24b-instruct",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Mistral Small 3 2 24b Instruct",
+    "name_cn": "Mistral Small 3 2 24b Instruct",
+    "model_id": "mistralai/mistral-small-3.2-24b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.075,
+    "output_price_per_mtok": 0.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/mistral-small-3.2-24b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "mistral-small-3-2-24b-instruct",
+      "Mistral Small 3 2 24b Instruct",
+      "mistralai/mistral-small-3.2-24b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "nemotron-3-5-lightning",
+    "family_id": "nvidia-nim",
+    "provider_id": "nvidia-nim",
+    "name": "Nemotron 3 5 Lightning",
+    "name_cn": "Nemotron 3 5 Lightning",
+    "model_id": "nvidia/nemotron-3.5-lightning",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.025,
+    "output_price_per_mtok": 0.1,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/nvidia/nemotron-3.5-lightning",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "nemotron-3-5-lightning",
+      "Nemotron 3 5 Lightning",
+      "nvidia/nemotron-3.5-lightning"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "nemotron-3-5-super-vl",
+    "family_id": "nvidia-nim",
+    "provider_id": "nvidia-nim",
+    "name": "Nemotron 3 5 Super VL",
+    "name_cn": "Nemotron 3 5 Super VL",
+    "model_id": "nvidia/nemotron-3.5-super-vl",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.15,
+    "output_price_per_mtok": 0.47,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-10",
+    "source_url": "https://openrouter.ai/models/nvidia/nemotron-3.5-super-vl",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "nemotron-3-5-super-vl",
+      "Nemotron 3 5 Super VL",
+      "nvidia/nemotron-3.5-super-vl"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
   }
 ]
