@@ -8855,5 +8855,1661 @@
     "benchmarks": [],
     "auto_promoted": true,
     "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-1-flash-lite-preview",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 3 1 Flash Lite Preview",
+    "name_cn": "Google Gemini 3 1 Flash Lite Preview",
+    "model_id": "google/gemini-3.1-flash-lite-preview",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.25,
+    "output_price_per_mtok": 1.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.1-flash-lite-preview",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-3-1-flash-lite-preview",
+      "Google Gemini 3 1 Flash Lite Preview",
+      "google/gemini-3.1-flash-lite-preview"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-1-pro-preview",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 3 1 PRO Preview",
+    "name_cn": "Google Gemini 3 1 PRO Preview",
+    "model_id": "google/gemini-3.1-pro-preview",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 12,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.1-pro-preview",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-3-1-pro-preview",
+      "Google Gemini 3 1 PRO Preview",
+      "google/gemini-3.1-pro-preview"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-1-pro-preview-customtools",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 3 1 PRO Preview Customtools",
+    "name_cn": "Google Gemini 3 1 PRO Preview Customtools",
+    "model_id": "google/gemini-3.1-pro-preview-customtools",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 12,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.1-pro-preview-customtools",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-3-1-pro-preview-customtools",
+      "Google Gemini 3 1 PRO Preview Customtools",
+      "google/gemini-3.1-pro-preview-customtools"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-6-flash",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 3 6 Flash",
+    "name_cn": "Google Gemini 3 6 Flash",
+    "model_id": "google/gemini-3.6-flash",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.75,
+    "output_price_per_mtok": 3.75,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.6-flash",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-3-6-flash",
+      "Google Gemini 3 6 Flash",
+      "google/gemini-3.6-flash"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-7-flash",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 3 7 Flash",
+    "name_cn": "Google Gemini 3 7 Flash",
+    "model_id": "google/gemini-3.7-flash",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.75,
+    "output_price_per_mtok": 3.75,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3.7-flash",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-3-7-flash",
+      "Google Gemini 3 7 Flash",
+      "google/gemini-3.7-flash"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-flash-preview",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 3 Flash Preview",
+    "name_cn": "Google Gemini 3 Flash Preview",
+    "model_id": "google/gemini-3-flash-preview",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.5,
+    "output_price_per_mtok": 3,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3-flash-preview",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-3-flash-preview",
+      "Google Gemini 3 Flash Preview",
+      "google/gemini-3-flash-preview"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-3-pro-image-preview",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 3 PRO Image Preview",
+    "name_cn": "Google Gemini 3 PRO Image Preview",
+    "model_id": "google/gemini-3-pro-image-preview",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 65536,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 12,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemini-3-pro-image-preview",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-3-pro-image-preview",
+      "Google Gemini 3 PRO Image Preview",
+      "google/gemini-3-pro-image-preview"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-4-argon",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 4 Argon",
+    "name_cn": "Google Gemini 4 Argon",
+    "model_id": "google/gemini-4-argon",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 4,
+    "output_price_per_mtok": 20,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-10",
+    "source_url": "https://openrouter.ai/models/google/gemini-4-argon",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-4-argon",
+      "Google Gemini 4 Argon",
+      "google/gemini-4-argon"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-4-carbon",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 4 Carbon",
+    "name_cn": "Google Gemini 4 Carbon",
+    "model_id": "google/gemini-4-carbon",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 4,
+    "output_price_per_mtok": 20,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/google/gemini-4-carbon",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-4-carbon",
+      "Google Gemini 4 Carbon",
+      "google/gemini-4-carbon"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-4-hydrogen",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 4 Hydrogen",
+    "name_cn": "Google Gemini 4 Hydrogen",
+    "model_id": "google/gemini-4-hydrogen",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.5,
+    "output_price_per_mtok": 7.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/google/gemini-4-hydrogen",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-4-hydrogen",
+      "Google Gemini 4 Hydrogen",
+      "google/gemini-4-hydrogen"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-4-neon",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini 4 Neon",
+    "name_cn": "Google Gemini 4 Neon",
+    "model_id": "google/gemini-4-neon",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 3,
+    "output_price_per_mtok": 15,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/google/gemini-4-neon",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-4-neon",
+      "Google Gemini 4 Neon",
+      "google/gemini-4-neon"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-helium",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini Helium",
+    "name_cn": "Google Gemini Helium",
+    "model_id": "google/gemini-helium",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.5,
+    "output_price_per_mtok": 7.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/google/gemini-helium",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-helium",
+      "Google Gemini Helium",
+      "google/gemini-helium"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-nano-banana-2-1",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini Nano Banana 2 1",
+    "name_cn": "Google Gemini Nano Banana 2 1",
+    "model_id": "google/gemini-nano-banana-2.1",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 65536,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.5,
+    "output_price_per_mtok": 7.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-10",
+    "source_url": "https://openrouter.ai/models/google/gemini-nano-banana-2.1",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-nano-banana-2-1",
+      "Google Gemini Nano Banana 2 1",
+      "google/gemini-nano-banana-2.1"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-omni-1-1-flash",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini Omni 1 1 Flash",
+    "name_cn": "Google Gemini Omni 1 1 Flash",
+    "model_id": "google/gemini-omni-1.1-flash",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.5,
+    "output_price_per_mtok": 9,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/google/gemini-omni-1.1-flash",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-omni-1-1-flash",
+      "Google Gemini Omni 1 1 Flash",
+      "google/gemini-omni-1.1-flash"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemini-omni-1-2-flash",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemini Omni 1 2 Flash",
+    "name_cn": "Google Gemini Omni 1 2 Flash",
+    "model_id": "google/gemini-omni-1.2-flash",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1.5,
+    "output_price_per_mtok": 9,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/google/gemini-omni-1.2-flash",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemini-omni-1-2-flash",
+      "Google Gemini Omni 1 2 Flash",
+      "google/gemini-omni-1.2-flash"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemma-2-27b-it",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemma 2 27b IT",
+    "name_cn": "Google Gemma 2 27b IT",
+    "model_id": "google/gemma-2-27b-it",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 8192,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.65,
+    "output_price_per_mtok": 0.65,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemma-2-27b-it",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemma-2-27b-it",
+      "Google Gemma 2 27b IT",
+      "google/gemma-2-27b-it"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemma-3-12b-it",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemma 3 12b IT",
+    "name_cn": "Google Gemma 3 12b IT",
+    "model_id": "google/gemma-3-12b-it",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.05,
+    "output_price_per_mtok": 0.15,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemma-3-12b-it",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemma-3-12b-it",
+      "Google Gemma 3 12b IT",
+      "google/gemma-3-12b-it"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemma-3-27b-it",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemma 3 27b IT",
+    "name_cn": "Google Gemma 3 27b IT",
+    "model_id": "google/gemma-3-27b-it",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.08,
+    "output_price_per_mtok": 0.16,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemma-3-27b-it",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemma-3-27b-it",
+      "Google Gemma 3 27b IT",
+      "google/gemma-3-27b-it"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemma-3-4b-it",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemma 3 4b IT",
+    "name_cn": "Google Gemma 3 4b IT",
+    "model_id": "google/gemma-3-4b-it",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.04,
+    "output_price_per_mtok": 0.05,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemma-3-4b-it",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemma-3-4b-it",
+      "Google Gemma 3 4b IT",
+      "google/gemma-3-4b-it"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemma-4-26b-a4b-it",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemma 4 26b A4b IT",
+    "name_cn": "Google Gemma 4 26b A4b IT",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.075,
+    "output_price_per_mtok": 0.225,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemma-4-26b-a4b-it",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemma-4-26b-a4b-it",
+      "Google Gemma 4 26b A4b IT",
+      "google/gemma-4-26b-a4b-it"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-gemma-4-31b-it",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Gemma 4 31b IT",
+    "name_cn": "Google Gemma 4 31b IT",
+    "model_id": "google/gemma-4-31b-it",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.2,
+    "output_price_per_mtok": 0.4,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/gemma-4-31b-it",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-gemma-4-31b-it",
+      "Google Gemma 4 31b IT",
+      "google/gemma-4-31b-it"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-lyria-3-clip-preview",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Lyria 3 Clip Preview",
+    "name_cn": "Google Lyria 3 Clip Preview",
+    "model_id": "google/lyria-3-clip-preview",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0,
+    "output_price_per_mtok": 0,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/lyria-3-clip-preview",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-lyria-3-clip-preview",
+      "Google Lyria 3 Clip Preview",
+      "google/lyria-3-clip-preview"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-lyria-3-pro-preview",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Lyria 3 PRO Preview",
+    "name_cn": "Google Lyria 3 PRO Preview",
+    "model_id": "google/lyria-3-pro-preview",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0,
+    "output_price_per_mtok": 0,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/google/lyria-3-pro-preview",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-lyria-3-pro-preview",
+      "Google Lyria 3 PRO Preview",
+      "google/lyria-3-pro-preview"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "google-lyria-4",
+    "family_id": "google-gemini",
+    "provider_id": "google",
+    "name": "Google Lyria 4",
+    "name_cn": "Google Lyria 4",
+    "model_id": "google/lyria-4",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0,
+    "output_price_per_mtok": 0,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/google/lyria-4",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "google-lyria-4",
+      "Google Lyria 4",
+      "google/lyria-4"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
   }
 ]
