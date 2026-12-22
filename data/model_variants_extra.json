@@ -14192,5 +14192,1661 @@
     "benchmarks": [],
     "auto_promoted": true,
     "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-6-cyber",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 6 Cyber",
+    "name_cn": "Openai GPT 5 6 Cyber",
+    "model_id": "openai/gpt-5.6-cyber",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 400000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 12.5,
+    "output_price_per_mtok": 75,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5.6-cyber",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-6-cyber",
+      "Openai GPT 5 6 Cyber",
+      "openai/gpt-5.6-cyber"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-6-luna",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 6 Luna",
+    "name_cn": "Openai GPT 5 6 Luna",
+    "model_id": "openai/gpt-5.6-luna",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.2,
+    "output_price_per_mtok": 1.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5.6-luna",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-6-luna",
+      "Openai GPT 5 6 Luna",
+      "openai/gpt-5.6-luna"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-6-luna-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 6 Luna PRO",
+    "name_cn": "Openai GPT 5 6 Luna PRO",
+    "model_id": "openai/gpt-5.6-luna-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.2,
+    "output_price_per_mtok": 1.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5.6-luna-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-6-luna-pro",
+      "Openai GPT 5 6 Luna PRO",
+      "openai/gpt-5.6-luna-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-6-sol",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 6 SOL",
+    "name_cn": "Openai GPT 5 6 SOL",
+    "model_id": "openai/gpt-5.6-sol",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 30,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5.6-sol",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-6-sol",
+      "Openai GPT 5 6 SOL",
+      "openai/gpt-5.6-sol"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-6-sol-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 6 SOL PRO",
+    "name_cn": "Openai GPT 5 6 SOL PRO",
+    "model_id": "openai/gpt-5.6-sol-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 30,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5.6-sol-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-6-sol-pro",
+      "Openai GPT 5 6 SOL PRO",
+      "openai/gpt-5.6-sol-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-6-terra",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 6 Terra",
+    "name_cn": "Openai GPT 5 6 Terra",
+    "model_id": "openai/gpt-5.6-terra",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 12,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5.6-terra",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-6-terra",
+      "Openai GPT 5 6 Terra",
+      "openai/gpt-5.6-terra"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-6-terra-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 6 Terra PRO",
+    "name_cn": "Openai GPT 5 6 Terra PRO",
+    "model_id": "openai/gpt-5.6-terra-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 12,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5.6-terra-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-6-terra-pro",
+      "Openai GPT 5 6 Terra PRO",
+      "openai/gpt-5.6-terra-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-mini",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 Mini",
+    "name_cn": "Openai GPT 5 Mini",
+    "model_id": "openai/gpt-5-mini",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 400000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.25,
+    "output_price_per_mtok": 2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5-mini",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-mini",
+      "Openai GPT 5 Mini",
+      "openai/gpt-5-mini"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-5-nano",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 5 Nano",
+    "name_cn": "Openai GPT 5 Nano",
+    "model_id": "openai/gpt-5-nano",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 400000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.05,
+    "output_price_per_mtok": 0.4,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-5-nano",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-5-nano",
+      "Openai GPT 5 Nano",
+      "openai/gpt-5-nano"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-1-sol",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 1 SOL",
+    "name_cn": "Openai GPT 6 1 SOL",
+    "model_id": "openai/gpt-6.1-sol",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 10,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-10",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.1-sol",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-1-sol",
+      "Openai GPT 6 1 SOL",
+      "openai/gpt-6.1-sol"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-1-sol-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 1 SOL PRO",
+    "name_cn": "Openai GPT 6 1 SOL PRO",
+    "model_id": "openai/gpt-6.1-sol-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 10,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-10",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.1-sol-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-1-sol-pro",
+      "Openai GPT 6 1 SOL PRO",
+      "openai/gpt-6.1-sol-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-1-terra",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 1 Terra",
+    "name_cn": "Openai GPT 6 1 Terra",
+    "model_id": "openai/gpt-6.1-terra",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1,
+    "output_price_per_mtok": 5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.1-terra",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-1-terra",
+      "Openai GPT 6 1 Terra",
+      "openai/gpt-6.1-terra"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-1-terra-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 1 Terra PRO",
+    "name_cn": "Openai GPT 6 1 Terra PRO",
+    "model_id": "openai/gpt-6.1-terra-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 1,
+    "output_price_per_mtok": 5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.1-terra-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-1-terra-pro",
+      "Openai GPT 6 1 Terra PRO",
+      "openai/gpt-6.1-terra-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-2-cyber",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 2 Cyber",
+    "name_cn": "Openai GPT 6 2 Cyber",
+    "model_id": "openai/gpt-6.2-cyber",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 40,
+    "output_price_per_mtok": 200,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.2-cyber",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-2-cyber",
+      "Openai GPT 6 2 Cyber",
+      "openai/gpt-6.2-cyber"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-2-sol",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 2 SOL",
+    "name_cn": "Openai GPT 6 2 SOL",
+    "model_id": "openai/gpt-6.2-sol",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 10,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.2-sol",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-2-sol",
+      "Openai GPT 6 2 SOL",
+      "openai/gpt-6.2-sol"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-2-sol-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 2 SOL PRO",
+    "name_cn": "Openai GPT 6 2 SOL PRO",
+    "model_id": "openai/gpt-6.2-sol-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 10,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-11",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6.2-sol-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-2-sol-pro",
+      "Openai GPT 6 2 SOL PRO",
+      "openai/gpt-6.2-sol-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-astra",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 Astra",
+    "name_cn": "Openai GPT 6 Astra",
+    "model_id": "openai/gpt-6-astra",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 10,
+    "output_price_per_mtok": 50,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6-astra",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-astra",
+      "Openai GPT 6 Astra",
+      "openai/gpt-6-astra"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-astra-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 Astra PRO",
+    "name_cn": "Openai GPT 6 Astra PRO",
+    "model_id": "openai/gpt-6-astra-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 10,
+    "output_price_per_mtok": 50,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6-astra-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-astra-pro",
+      "Openai GPT 6 Astra PRO",
+      "openai/gpt-6-astra-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-luna",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 Luna",
+    "name_cn": "Openai GPT 6 Luna",
+    "model_id": "openai/gpt-6-luna",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.1,
+    "output_price_per_mtok": 0.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6-luna",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-luna",
+      "Openai GPT 6 Luna",
+      "openai/gpt-6-luna"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-luna-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 Luna PRO",
+    "name_cn": "Openai GPT 6 Luna PRO",
+    "model_id": "openai/gpt-6-luna-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.1,
+    "output_price_per_mtok": 0.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6-luna-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-luna-pro",
+      "Openai GPT 6 Luna PRO",
+      "openai/gpt-6-luna-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-sol",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 SOL",
+    "name_cn": "Openai GPT 6 SOL",
+    "model_id": "openai/gpt-6-sol",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 10,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6-sol",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-sol",
+      "Openai GPT 6 SOL",
+      "openai/gpt-6-sol"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-6-sol-pro",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT 6 SOL PRO",
+    "name_cn": "Openai GPT 6 SOL PRO",
+    "model_id": "openai/gpt-6-sol-pro",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1050000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 10,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-6-sol-pro",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-6-sol-pro",
+      "Openai GPT 6 SOL PRO",
+      "openai/gpt-6-sol-pro"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-audio",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT Audio",
+    "name_cn": "Openai GPT Audio",
+    "model_id": "openai/gpt-audio",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 128000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2.5,
+    "output_price_per_mtok": 10,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-audio",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-audio",
+      "Openai GPT Audio",
+      "openai/gpt-audio"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-audio-mini",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT Audio Mini",
+    "name_cn": "Openai GPT Audio Mini",
+    "model_id": "openai/gpt-audio-mini",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 128000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.6,
+    "output_price_per_mtok": 2.4,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-audio-mini",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "openai-gpt-audio-mini",
+      "Openai GPT Audio Mini",
+      "openai/gpt-audio-mini"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
   }
 ]
