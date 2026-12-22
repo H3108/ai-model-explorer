@@ -6647,5 +6647,557 @@
     "benchmarks": [],
     "auto_promoted": true,
     "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-4-1",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Opus 4 1",
+    "name_cn": "Anthropic Claude Opus 4 1",
+    "model_id": "anthropic/claude-opus-4.1",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 200000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 15,
+    "output_price_per_mtok": 75,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-4.1",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-opus-4-1",
+      "Anthropic Claude Opus 4 1",
+      "anthropic/claude-opus-4.1"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-4-5",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Opus 4 5",
+    "name_cn": "Anthropic Claude Opus 4 5",
+    "model_id": "anthropic/claude-opus-4.5",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 200000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 25,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-4.5",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-opus-4-5",
+      "Anthropic Claude Opus 4 5",
+      "anthropic/claude-opus-4.5"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-4-6",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Opus 4 6",
+    "name_cn": "Anthropic Claude Opus 4 6",
+    "model_id": "anthropic/claude-opus-4.6",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 25,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-4.6",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-opus-4-6",
+      "Anthropic Claude Opus 4 6",
+      "anthropic/claude-opus-4.6"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-4-7",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Opus 4 7",
+    "name_cn": "Anthropic Claude Opus 4 7",
+    "model_id": "anthropic/claude-opus-4.7",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 25,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-4.7",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-opus-4-7",
+      "Anthropic Claude Opus 4 7",
+      "anthropic/claude-opus-4.7"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-4-8",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Opus 4 8",
+    "name_cn": "Anthropic Claude Opus 4 8",
+    "model_id": "anthropic/claude-opus-4.8",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 25,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-4.8",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-opus-4-8",
+      "Anthropic Claude Opus 4 8",
+      "anthropic/claude-opus-4.8"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-5",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Opus 5",
+    "name_cn": "Anthropic Claude Opus 5",
+    "model_id": "anthropic/claude-opus-5",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 25,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-5",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-opus-5",
+      "Anthropic Claude Opus 5",
+      "anthropic/claude-opus-5"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-opus-5-6",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Opus 5 6",
+    "name_cn": "Anthropic Claude Opus 5 6",
+    "model_id": "anthropic/claude-opus-5.6",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 4,
+    "output_price_per_mtok": 20,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-opus-5.6",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-opus-5-6",
+      "Anthropic Claude Opus 5 6",
+      "anthropic/claude-opus-5.6"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "anthropic-claude-sonnet-4-5",
+    "family_id": "anthropic-claude",
+    "provider_id": "anthropic",
+    "name": "Anthropic Claude Sonnet 4 5",
+    "name_cn": "Anthropic Claude Sonnet 4 5",
+    "model_id": "anthropic/claude-sonnet-4.5",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 3,
+    "output_price_per_mtok": 15,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/anthropic/claude-sonnet-4.5",
+    "verified": true,
+    "verified_date": "2026-12-22",
+    "last_verified_at": "2026-12-22",
+    "last_checked_at": "2026-12-22",
+    "aliases": [
+      "anthropic-claude-sonnet-4-5",
+      "Anthropic Claude Sonnet 4 5",
+      "anthropic/claude-sonnet-4.5"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
   }
 ]
