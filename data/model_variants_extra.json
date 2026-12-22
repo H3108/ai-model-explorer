@@ -6860,9 +6860,9 @@
     "family_id": "anthropic-claude",
     "provider_id": "anthropic",
     "name": "Anthropic Claude Opus 4 7",
-    "name_cn": "Anthropic Claude Opus 4 7",
+    "name_cn": "Claude Opus 4.7 高上下文对话模型",
     "model_id": "anthropic/claude-opus-4.7",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "百万上下文的高端对话模型，适合长文本与代码任务",
     "context_window": 1000000,
     "max_output_tokens": null,
     "input_price_per_mtok": 5,
@@ -6876,28 +6876,35 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "定位为高端对话模型，支持百万级上下文，适合长链条推理"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "Claude 系列以代码生成与审查能力见长，未给出具体评测数据"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "未明确说明工具调用能力，仅长上下文对多步流程有一定帮助"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "大型通用模型，知识覆盖面较广，但无公开基准佐证"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "以英文为主，中文及其他语言可用但未强调多语优化"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "长文档阅读与总结",
+      "代码编写与审查",
+      "复杂多轮对话"
+    ],
+    "avoid_for": [
+      "超低延迟的实时交互",
+      "低成本大批量简单任务"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/anthropic/claude-opus-4.7",
     "verified": true,
@@ -6922,16 +6929,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-22（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "anthropic-claude-opus-4-8",
     "family_id": "anthropic-claude",
     "provider_id": "anthropic",
     "name": "Anthropic Claude Opus 4 8",
-    "name_cn": "Anthropic Claude Opus 4 8",
+    "name_cn": "Anthropic Claude Opus 4 8 长上下文对话模型",
     "model_id": "anthropic/claude-opus-4.8",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "长上下文复杂推理与代码对话模型",
     "context_window": 1000000,
     "max_output_tokens": null,
     "input_price_per_mtok": 5,
@@ -6945,28 +6952,36 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "旗舰对话定位配合百万上下文，适合复杂推理任务"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "Claude 系列通常具备较强代码理解与生成能力"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "长上下文与复杂任务处理能力适合多步代理场景"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "旗舰模型定位，知识覆盖与综合问答能力较强"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "未提供多语言专项信息，保守定为中等"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "复杂推理",
+      "代码生成与审查",
+      "长文档分析",
+      "多轮对话"
+    ],
+    "avoid_for": [
+      "超低延迟场景",
+      "低成本高并发场景"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/anthropic/claude-opus-4.8",
     "verified": true,
@@ -6991,16 +7006,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-22（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "anthropic-claude-opus-5",
     "family_id": "anthropic-claude",
     "provider_id": "anthropic",
     "name": "Anthropic Claude Opus 5",
-    "name_cn": "Anthropic Claude Opus 5",
+    "name_cn": "Anthropic Claude Opus 5（长上下文推理模型）",
     "model_id": "anthropic/claude-opus-5",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "百万上下文的长文本推理与编码型对话模型，输出成本偏高。",
     "context_window": 1000000,
     "max_output_tokens": null,
     "input_price_per_mtok": 5,
@@ -7014,28 +7029,36 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "面向复杂推理与长文本分析的主力档位，但无公开基准佐证。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "Claude 系列一贯偏重代码理解与生成，属擅长方向。"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "百万上下文利于多轮工具调用与长任务状态保持。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "通用知识与长文档读取能力较强，细节需外部检索校验。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "英文为主，中文等语种可用但未给出多语评测依据。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "百万级长文档归纳与跨文件比对",
+      "复杂代码库理解与重构",
+      "长链路 agent 与工具调用任务"
+    ],
+    "avoid_for": [
+      "低延迟实时对话",
+      "高频短问答的批量场景（$5/$25 成本偏高）",
+      "需要严格可复现基准结论的选型评估"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/anthropic/claude-opus-5",
     "verified": true,
@@ -7060,7 +7083,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-22（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "anthropic-claude-opus-5-6",
