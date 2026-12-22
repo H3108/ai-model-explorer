@@ -56,7 +56,7 @@
     "release_date": "2026",
     "source_url": "https://platform.openai.com/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-22",
     "aliases": [
       "gpt-5.5",
       "OpenAI",
@@ -130,7 +130,7 @@
     "release_date": "2026",
     "source_url": "https://platform.openai.com/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-22",
     "aliases": [
       "gpt-5.4",
       "OpenAI",
@@ -202,7 +202,7 @@
     "release_date": "2026",
     "source_url": "https://platform.openai.com/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-05",
+    "verified_date": "2026-12-22",
     "aliases": [
       "gpt-5.4-mini",
       "OpenAI",
@@ -274,7 +274,7 @@
     "release_date": "2026",
     "source_url": "https://platform.openai.com/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-05",
+    "verified_date": "2026-12-22",
     "aliases": [
       "gpt-5.4-nano",
       "OpenAI",
@@ -346,7 +346,7 @@
     "release_date": "2026",
     "source_url": "https://platform.openai.com/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-22",
     "aliases": [
       "gpt-5.5-pro",
       "OpenAI",
@@ -421,7 +421,7 @@
     "release_date": "2026-06",
     "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
     "verified": true,
-    "verified_date": "2026-08-05",
+    "verified_date": "2026-12-22",
     "aliases": [
       "claude-fable-5",
       "Anthropic",
@@ -495,7 +495,7 @@
     "release_date": "2026",
     "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
     "verified": true,
-    "verified_date": "2026-08-05",
+    "verified_date": "2026-12-22",
     "aliases": [
       "claude-opus-5",
       "Anthropic",
@@ -567,7 +567,7 @@
     "release_date": "2026",
     "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-22",
     "aliases": [
       "claude-sonnet-5",
       "Anthropic",
@@ -638,7 +638,7 @@
     "release_date": "2025-10",
     "source_url": "https://docs.anthropic.com/en/docs/about-claude/models",
     "verified": true,
-    "verified_date": "2026-08-05",
+    "verified_date": "2026-12-22",
     "aliases": [
       "claude-haiku-4-5-20251001",
       "Anthropic",
@@ -713,7 +713,7 @@
     "release_date": "2026",
     "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-05",
+    "verified_date": "2026-12-22",
     "price_note": "≤200K 上下文 $2/$12；>200K 升至 $4/$18。",
     "aliases": [
       "gemini-3.1-pro",
@@ -786,7 +786,7 @@
     "release_date": "2026",
     "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-22",
     "free": false,
     "free_note": "Gemini 提供限速率免费 API 层（Google AI Studio / 免费 API key）；按本站口径不计入「免费」筛选",
     "aliases": [
@@ -858,7 +858,7 @@
     "release_date": "2026",
     "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-05",
+    "verified_date": "2026-12-22",
     "free": false,
     "free_note": "Gemini 提供限速率免费 API 层（Google AI Studio / 免费 API key）；按本站口径不计入「免费」筛选",
     "aliases": [
@@ -932,7 +932,7 @@
     "release_date": "2026",
     "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-22",
     "free": false,
     "free_note": "Gemini 提供限速率免费 API 层（Google AI Studio / 免费 API key）；按本站口径不计入「免费」筛选",
     "aliases": [
@@ -1005,7 +1005,7 @@
     "release_date": "2025",
     "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
     "verified": true,
-    "verified_date": "2026-08-08",
+    "verified_date": "2026-12-22",
     "price_note": "计划 2026-10-16 退役，建议新项目用 3.x。",
     "aliases": [
       "Gemini 2.5 Pro（旧版）",
