@@ -15848,5 +15848,1661 @@
     "benchmarks": [],
     "auto_promoted": true,
     "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-chat-latest",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT Chat Latest",
+    "name_cn": "Openai GPT Chat Latest",
+    "model_id": "openai/gpt-chat-latest",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 400000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 5,
+    "output_price_per_mtok": 30,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-chat-latest",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "openai-gpt-chat-latest",
+      "Openai GPT Chat Latest",
+      "openai/gpt-chat-latest"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-oss-120b",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT OSS 120b",
+    "name_cn": "Openai GPT OSS 120b",
+    "model_id": "openai/gpt-oss-120b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.09,
+    "output_price_per_mtok": 0.36,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-oss-120b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "openai-gpt-oss-120b",
+      "Openai GPT OSS 120b",
+      "openai/gpt-oss-120b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-oss-20b",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT OSS 20b",
+    "name_cn": "Openai GPT OSS 20b",
+    "model_id": "openai/gpt-oss-20b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.03,
+    "output_price_per_mtok": 0.13,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-oss-20b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "openai-gpt-oss-20b",
+      "Openai GPT OSS 20b",
+      "openai/gpt-oss-20b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "openai-gpt-oss-safeguard-20b",
+    "family_id": "openai-gpt6x",
+    "provider_id": "openai",
+    "name": "Openai GPT OSS Safeguard 20b",
+    "name_cn": "Openai GPT OSS Safeguard 20b",
+    "model_id": "openai/gpt-oss-safeguard-20b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.17,
+    "output_price_per_mtok": 0.36,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/openai/gpt-oss-safeguard-20b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "openai-gpt-oss-safeguard-20b",
+      "Openai GPT OSS Safeguard 20b",
+      "openai/gpt-oss-safeguard-20b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "pixtral-large-2502",
+    "family_id": "mistral-mistral",
+    "provider_id": "mistral",
+    "name": "Pixtral Large 2502",
+    "name_cn": "Pixtral Large 2502",
+    "model_id": "mistralai/pixtral-large-2502",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 128000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 2,
+    "output_price_per_mtok": 6,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/mistralai/pixtral-large-2502",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "pixtral-large-2502",
+      "Pixtral Large 2502",
+      "mistralai/pixtral-large-2502"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen-2-5-72b-instruct",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen 2 5 72b Instruct",
+    "name_cn": "Qwen 2 5 72b Instruct",
+    "model_id": "qwen/qwen-2.5-72b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 32768,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.36,
+    "output_price_per_mtok": 0.4,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen-2.5-72b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen-2-5-72b-instruct",
+      "Qwen 2 5 72b Instruct",
+      "qwen/qwen-2.5-72b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen-2-5-coder-32b-instruct",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen 2 5 Coder 32b Instruct",
+    "name_cn": "Qwen 2 5 Coder 32b Instruct",
+    "model_id": "qwen/qwen-2.5-coder-32b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 32768,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.66,
+    "output_price_per_mtok": 1,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen-2.5-coder-32b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen-2-5-coder-32b-instruct",
+      "Qwen 2 5 Coder 32b Instruct",
+      "qwen/qwen-2.5-coder-32b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen2-5-vl-72b-instruct",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen2 5 VL 72b Instruct",
+    "name_cn": "Qwen2 5 VL 72b Instruct",
+    "model_id": "qwen/qwen2.5-vl-72b-instruct",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 128000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.8,
+    "output_price_per_mtok": 1,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen2.5-vl-72b-instruct",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen2-5-vl-72b-instruct",
+      "Qwen2 5 VL 72b Instruct",
+      "qwen/qwen2.5-vl-72b-instruct"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-14b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 14b",
+    "name_cn": "Qwen3 14b",
+    "model_id": "qwen/qwen3-14b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 40960,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.12,
+    "output_price_per_mtok": 0.24,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3-14b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-14b",
+      "Qwen3 14b",
+      "qwen/qwen3-14b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-235b-a22b-2507",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 235b A22b 2507",
+    "name_cn": "Qwen3 235b A22b 2507",
+    "model_id": "qwen/qwen3-235b-a22b-2507",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.14,
+    "output_price_per_mtok": 0.8,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3-235b-a22b-2507",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-235b-a22b-2507",
+      "Qwen3 235b A22b 2507",
+      "qwen/qwen3-235b-a22b-2507"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-30b-a3b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 30b A3b",
+    "name_cn": "Qwen3 30b A3b",
+    "model_id": "qwen/qwen3-30b-a3b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 40960,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.12,
+    "output_price_per_mtok": 0.5,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3-30b-a3b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-30b-a3b",
+      "Qwen3 30b A3b",
+      "qwen/qwen3-30b-a3b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-30b-a3b-instruct-2507",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 30b A3b Instruct 2507",
+    "name_cn": "Qwen3 30b A3b Instruct 2507",
+    "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.1,
+    "output_price_per_mtok": 0.3,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3-30b-a3b-instruct-2507",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-30b-a3b-instruct-2507",
+      "Qwen3 30b A3b Instruct 2507",
+      "qwen/qwen3-30b-a3b-instruct-2507"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-32b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 32b",
+    "name_cn": "Qwen3 32b",
+    "model_id": "qwen/qwen3-32b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 131072,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.08,
+    "output_price_per_mtok": 0.28,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3-32b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-32b",
+      "Qwen3 32b",
+      "qwen/qwen3-32b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-122b-a10b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 122b A10b",
+    "name_cn": "Qwen3 5 122b A10b",
+    "model_id": "qwen/qwen3.5-122b-a10b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.26,
+    "output_price_per_mtok": 2.08,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-122b-a10b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-122b-a10b",
+      "Qwen3 5 122b A10b",
+      "qwen/qwen3.5-122b-a10b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-27b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 27b",
+    "name_cn": "Qwen3 5 27b",
+    "model_id": "qwen/qwen3.5-27b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.26,
+    "output_price_per_mtok": 2.6,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-27b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-27b",
+      "Qwen3 5 27b",
+      "qwen/qwen3.5-27b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-35b-a3b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 35b A3b",
+    "name_cn": "Qwen3 5 35b A3b",
+    "model_id": "qwen/qwen3.5-35b-a3b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.15,
+    "output_price_per_mtok": 1,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-35b-a3b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-35b-a3b",
+      "Qwen3 5 35b A3b",
+      "qwen/qwen3.5-35b-a3b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-397b-a17b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 397b A17b",
+    "name_cn": "Qwen3 5 397b A17b",
+    "model_id": "qwen/qwen3.5-397b-a17b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.45,
+    "output_price_per_mtok": 3,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-397b-a17b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-397b-a17b",
+      "Qwen3 5 397b A17b",
+      "qwen/qwen3.5-397b-a17b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-9b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 9b",
+    "name_cn": "Qwen3 5 9b",
+    "model_id": "qwen/qwen3.5-9b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.085,
+    "output_price_per_mtok": 0.125,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-9b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-9b",
+      "Qwen3 5 9b",
+      "qwen/qwen3.5-9b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-flash-02-23",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 Flash 02 23",
+    "name_cn": "Qwen3 5 Flash 02 23",
+    "model_id": "qwen/qwen3.5-flash-02-23",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.065,
+    "output_price_per_mtok": 0.26,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-flash-02-23",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-flash-02-23",
+      "Qwen3 5 Flash 02 23",
+      "qwen/qwen3.5-flash-02-23"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-plus-02-15",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 Plus 02 15",
+    "name_cn": "Qwen3 5 Plus 02 15",
+    "model_id": "qwen/qwen3.5-plus-02-15",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.26,
+    "output_price_per_mtok": 1.56,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-plus-02-15",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-plus-02-15",
+      "Qwen3 5 Plus 02 15",
+      "qwen/qwen3.5-plus-02-15"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-5-plus-20260420",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 5 Plus 20260420",
+    "name_cn": "Qwen3 5 Plus 20260420",
+    "model_id": "qwen/qwen3.5-plus-20260420",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.3,
+    "output_price_per_mtok": 1.8,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.5-plus-20260420",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-5-plus-20260420",
+      "Qwen3 5 Plus 20260420",
+      "qwen/qwen3.5-plus-20260420"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-6-27b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 6 27b",
+    "name_cn": "Qwen3 6 27b",
+    "model_id": "qwen/qwen3.6-27b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.45,
+    "output_price_per_mtok": 3.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.6-27b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-6-27b",
+      "Qwen3 6 27b",
+      "qwen/qwen3.6-27b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-6-35b-a3b",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 6 35b A3b",
+    "name_cn": "Qwen3 6 35b A3b",
+    "model_id": "qwen/qwen3.6-35b-a3b",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 262144,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.12,
+    "output_price_per_mtok": 0.9,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.6-35b-a3b",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-6-35b-a3b",
+      "Qwen3 6 35b A3b",
+      "qwen/qwen3.6-35b-a3b"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "qwen3-6-flash",
+    "family_id": "qwen-qwen",
+    "provider_id": "alibaba-qwen",
+    "name": "Qwen3 6 Flash",
+    "name_cn": "Qwen3 6 Flash",
+    "model_id": "qwen/qwen3.6-flash",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1000000,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.1875,
+    "output_price_per_mtok": 1.125,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-09",
+    "source_url": "https://openrouter.ai/models/qwen/qwen3.6-flash",
+    "verified": true,
+    "verified_date": "2026-12-23",
+    "last_verified_at": "2026-12-23",
+    "last_checked_at": "2026-12-23",
+    "aliases": [
+      "qwen3-6-flash",
+      "Qwen3 6 Flash",
+      "qwen/qwen3.6-flash"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
   }
 ]

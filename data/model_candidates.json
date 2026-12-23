@@ -164,9 +164,11 @@
     "source_key": "openai/gpt-chat-latest",
     "source_url": "https://openrouter.ai/models/openai/gpt-chat-latest",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "openai-gpt-5-4-image-2",
@@ -428,9 +430,11 @@
     "source_key": "openai/gpt-oss-safeguard-20b",
     "source_url": "https://openrouter.ai/models/openai/gpt-oss-safeguard-20b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "openai-gpt-5-image-mini",
@@ -547,9 +551,11 @@
     "source_key": "openai/gpt-oss-120b",
     "source_url": "https://openrouter.ai/models/openai/gpt-oss-120b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "openai-gpt-oss-20b",
@@ -564,9 +570,11 @@
     "source_key": "openai/gpt-oss-20b",
     "source_url": "https://openrouter.ai/models/openai/gpt-oss-20b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "openai-o3-pro",
@@ -2166,8 +2174,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.8-flash",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-8-27b",
@@ -2183,8 +2191,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.8-27b",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-8-2-4t-a95b",
@@ -2200,8 +2208,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.8-2.4t-a95b",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-7-flash",
@@ -2217,8 +2225,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.7-flash",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-7-plus",
@@ -2234,8 +2242,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.7-plus",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-7-max",
@@ -2251,8 +2259,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.7-max",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-5-plus-20260420",
@@ -2267,9 +2275,11 @@
     "source_key": "qwen/qwen3.5-plus-20260420",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-plus-20260420",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-6-flash",
@@ -2284,9 +2294,11 @@
     "source_key": "qwen/qwen3.6-flash",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.6-flash",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-6-35b-a3b",
@@ -2301,9 +2313,11 @@
     "source_key": "qwen/qwen3.6-35b-a3b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.6-35b-a3b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-6-max-preview",
@@ -2333,9 +2347,11 @@
     "source_key": "qwen/qwen3.6-27b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.6-27b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-6-plus",
@@ -2351,8 +2367,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.6-plus",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-5-9b",
@@ -2367,9 +2383,11 @@
     "source_key": "qwen/qwen3.5-9b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-9b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-5-35b-a3b",
@@ -2378,15 +2396,17 @@
     "name_cn": "",
     "one_liner_cn": "",
     "context_window": 262144,
-    "input_price_per_mtok": 0.065,
-    "output_price_per_mtok": 0.75,
+    "input_price_per_mtok": 0.15,
+    "output_price_per_mtok": 1,
     "source": "openrouter",
     "source_key": "qwen/qwen3.5-35b-a3b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-35b-a3b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-5-27b",
@@ -2401,9 +2421,11 @@
     "source_key": "qwen/qwen3.5-27b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-27b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-5-122b-a10b",
@@ -2418,9 +2440,11 @@
     "source_key": "qwen/qwen3.5-122b-a10b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-122b-a10b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-5-flash-02-23",
@@ -2435,9 +2459,11 @@
     "source_key": "qwen/qwen3.5-flash-02-23",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-flash-02-23",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-5-plus-02-15",
@@ -2452,9 +2478,11 @@
     "source_key": "qwen/qwen3.5-plus-02-15",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-plus-02-15",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-5-397b-a17b",
@@ -2469,9 +2497,11 @@
     "source_key": "qwen/qwen3.5-397b-a17b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3.5-397b-a17b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-max-thinking",
@@ -2502,8 +2532,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3-coder-next",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-vl-32b-instruct",
@@ -2549,8 +2579,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3-vl-8b-instruct",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-vl-30b-a3b-thinking",
@@ -2581,8 +2611,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3-vl-30b-a3b-instruct",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-vl-235b-a22b-thinking",
@@ -2613,8 +2643,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3-vl-235b-a22b-instruct",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-max",
@@ -2660,8 +2690,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3-coder-flash",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-next-80b-a3b-thinking",
@@ -2685,15 +2715,15 @@
     "name_cn": "",
     "one_liner_cn": "",
     "context_window": 262144,
-    "input_price_per_mtok": 0.1,
+    "input_price_per_mtok": 0.09,
     "output_price_per_mtok": 1.1,
     "source": "openrouter",
     "source_key": "qwen/qwen3-next-80b-a3b-instruct",
     "source_url": "https://openrouter.ai/models/qwen/qwen3-next-80b-a3b-instruct",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen-plus-2025-07-28",
@@ -2739,8 +2769,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3-coder-30b-a3b-instruct",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-30b-a3b-instruct-2507",
@@ -2755,9 +2785,11 @@
     "source_key": "qwen/qwen3-30b-a3b-instruct-2507",
     "source_url": "https://openrouter.ai/models/qwen/qwen3-30b-a3b-instruct-2507",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-235b-a22b-thinking-2507",
@@ -2788,8 +2820,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3-coder",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-235b-a22b-2507",
@@ -2804,9 +2836,11 @@
     "source_key": "qwen/qwen3-235b-a22b-2507",
     "source_url": "https://openrouter.ai/models/qwen/qwen3-235b-a22b-2507",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-30b-a3b",
@@ -2821,9 +2855,11 @@
     "source_key": "qwen/qwen3-30b-a3b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3-30b-a3b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-8b",
@@ -2853,9 +2889,11 @@
     "source_key": "qwen/qwen3-14b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3-14b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-32b",
@@ -2870,9 +2908,11 @@
     "source_key": "qwen/qwen3-32b",
     "source_url": "https://openrouter.ai/models/qwen/qwen3-32b",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen3-235b-a22b",
@@ -2902,9 +2942,11 @@
     "source_key": "qwen/qwen2.5-vl-72b-instruct",
     "source_url": "https://openrouter.ai/models/qwen/qwen2.5-vl-72b-instruct",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen-2-5-coder-32b-instruct",
@@ -2919,9 +2961,11 @@
     "source_key": "qwen/qwen-2.5-coder-32b-instruct",
     "source_url": "https://openrouter.ai/models/qwen/qwen-2.5-coder-32b-instruct",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "qwen-2-5-7b-instruct",
@@ -2951,9 +2995,11 @@
     "source_key": "qwen/qwen-2.5-72b-instruct",
     "source_url": "https://openrouter.ai/models/qwen/qwen-2.5-72b-instruct",
     "discovered_at": "2026-09-05",
-    "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "status": "promoted",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "glm-5-3-flash",
@@ -3269,8 +3315,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "groq-meta-llama-llama-prompt-guard-2-86m",
@@ -3286,8 +3332,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "groq-meta-llama-llama-guard-4-12b",
@@ -3318,8 +3364,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "groq-openai-gpt-oss-20b",
@@ -3335,8 +3381,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "groq-openai-gpt-oss-safeguard-20b",
@@ -3352,8 +3398,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "groq-qwen-qwen3-6-27b",
@@ -3384,8 +3430,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-ai-21-1b-41b",
@@ -3400,8 +3446,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-ai-4-1b-8b",
@@ -3416,8 +3462,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-ai-41-1b-80b",
@@ -3432,8 +3478,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-ai-8-1b-21b",
@@ -3448,8 +3494,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 1000
   },
   {
@@ -3465,8 +3511,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-ai-embedding-151m-to-350m",
@@ -3481,8 +3527,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-ai-embedding-up-to-150m",
@@ -3497,8 +3543,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-baai-bge-base-en-v1-5",
@@ -3514,8 +3560,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-ai-up-to-4b",
@@ -3530,8 +3576,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-235b-a22b-instruct-2507-tput",
@@ -3592,8 +3638,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-deepseek-ai-deepseek-r1",
@@ -3639,8 +3685,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-deepseek-ai-deepseek-v3-1",
@@ -3656,8 +3702,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-meta-llama-llama-3-3-70b-instruct-turbo",
@@ -3673,8 +3719,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-meta-llama-llama-3-3-70b-instruct-turbo-free",
@@ -3717,8 +3763,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 1048576
   },
   {
@@ -3748,8 +3794,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 131072
   },
   {
@@ -3765,8 +3811,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 131072
   },
   {
@@ -3782,8 +3828,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 32768
   },
   {
@@ -3799,8 +3845,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-openai-gpt-oss-120b",
@@ -3816,8 +3862,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-openai-gpt-oss-20b",
@@ -3833,8 +3879,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-zai-org-glm-4-5-air-fp8",
@@ -3850,8 +3896,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-zai-org-glm-4-6",
@@ -3867,8 +3913,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-zai-org-glm-4-7",
@@ -3884,8 +3930,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-moonshotai-kimi-k2-5",
@@ -3931,8 +3977,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-next-80b-a3b-thinking",
@@ -3948,8 +3994,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-5-397b-a17b",
@@ -3965,8 +4011,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-minimaxai-minimax-m3",
@@ -3982,8 +4028,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-prism-ml-ternary-bonsai-27b",
@@ -3999,8 +4045,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-5-9b",
@@ -4016,8 +4062,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-6-plus",
@@ -4033,8 +4079,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-7-max",
@@ -4050,8 +4096,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-7-plus",
@@ -4067,8 +4113,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-8-2-4t-a95b",
@@ -4084,8 +4130,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-arize-ai-qwen-2-1-5b-instruct",
@@ -4101,8 +4147,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-deepseek-ai-deepseek-v4-flash-0731",
@@ -4118,8 +4164,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-deepseek-ai-deepseek-v4-pro",
@@ -4150,8 +4196,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-google-gemma-3n-e4b-it",
@@ -4182,8 +4228,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-intfloat-multilingual-e5-large-instruct",
@@ -4229,8 +4275,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-moonshotai-kimi-k2-7-code",
@@ -4246,8 +4292,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-moonshotai-kimi-k3",
@@ -4263,8 +4309,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-nvidia-nemotron-3-ultra-550b-a55b",
@@ -4280,8 +4326,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-pearl-ai-gemma-4-31b-it",
@@ -4312,8 +4358,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-thinkingmachines-inkling-small",
@@ -4344,8 +4390,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-zai-org-glm-5-3",
@@ -4361,8 +4407,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-zai-org-glm-5-3-flash",
@@ -4378,8 +4424,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-8-flash",
@@ -4395,8 +4441,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-2-7b-chat-fp16",
@@ -4412,8 +4458,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-2-7b-chat-int8",
@@ -4429,8 +4475,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-mistral-mistral-7b-instruct-v0-1",
@@ -4446,8 +4492,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-hf-thebloke-codellama-7b-instruct-awq",
@@ -4463,8 +4509,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-openai-gpt-oss-120b",
@@ -4480,8 +4526,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-google-gemma-2b-it-lora",
@@ -4497,8 +4543,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-3-2-3b-instruct",
@@ -4514,8 +4560,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-guard-3-8b",
@@ -4531,8 +4577,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-mistral-mistral-7b-instruct-v0-2-lora",
@@ -4548,8 +4594,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-moonshotai-kimi-k2-7-code",
@@ -4565,8 +4611,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-deepseek-ai-deepseek-r1-distill-qwen-32b",
@@ -4582,8 +4628,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-3-1-8b-instruct-fp8",
@@ -4599,8 +4645,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-3-2-1b-instruct",
@@ -4616,8 +4662,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-moonshotai-kimi-k2-6",
@@ -4633,8 +4679,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-zai-org-glm-4-7-flash",
@@ -4650,8 +4696,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-llama-2-7b-chat-hf-lora",
@@ -4667,8 +4713,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-3-3-70b-instruct-fp8-fast",
@@ -4684,8 +4730,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-ibm-granite-granite-4-0-h-micro",
@@ -4701,8 +4747,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-qwen-qwen2-5-coder-32b-instruct",
@@ -4718,8 +4764,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-zai-org-glm-5-2",
@@ -4735,8 +4781,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-nvidia-nemotron-3-120b-a12b",
@@ -4752,8 +4798,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-aisingapore-gemma-sea-lion-v4-27b-it",
@@ -4769,8 +4815,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-qwen-qwen3-30b-a3b-fp8",
@@ -4786,8 +4832,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-google-gemma-7b-it-lora",
@@ -4803,8 +4849,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-google-gemma-4-26b-a4b-it",
@@ -4820,8 +4866,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-mistralai-mistral-small-3-1-24b-instruct",
@@ -4837,8 +4883,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-3-2-11b-vision-instruct",
@@ -4854,8 +4900,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-openai-gpt-oss-20b",
@@ -4871,8 +4917,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-meta-llama-4-scout-17b-16e-instruct",
@@ -4888,8 +4934,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-qwen-qwq-32b",
@@ -4905,8 +4951,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-2-13b",
@@ -4922,8 +4968,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-2-13b-chat",
@@ -4939,8 +4985,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-2-70b",
@@ -4956,8 +5002,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-2-70b-chat",
@@ -4973,8 +5019,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-2-7b",
@@ -4990,8 +5036,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-2-7b-chat",
@@ -5007,8 +5053,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-3-70b",
@@ -5024,8 +5070,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-3-70b-instruct",
@@ -5041,8 +5087,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-3-8b",
@@ -5058,8 +5104,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-3-8b-instruct",
@@ -5075,8 +5121,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-mistralai-mistral-7b-instruct-v0-2",
@@ -5092,8 +5138,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-mistralai-mistral-7b-v0-1",
@@ -5109,8 +5155,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-mistralai-mixtral-8x7b-instruct-v0-1",
@@ -5126,8 +5172,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5",
@@ -5142,8 +5188,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-oss-20b",
@@ -5158,8 +5204,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-4-5-haiku",
@@ -5174,8 +5220,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-3-3-8b-instruct",
@@ -5190,8 +5236,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-4o",
@@ -5206,8 +5252,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-o4-mini",
@@ -5222,8 +5268,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-o1-mini",
@@ -5238,8 +5284,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-o1",
@@ -5254,8 +5300,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-4o-mini",
@@ -5270,8 +5316,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-qwen-qwen3-235b-a22b-instruct-2507",
@@ -5286,8 +5332,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-4-sonnet",
@@ -5302,8 +5348,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-deepseek-ai-deepseek-v3",
@@ -5319,8 +5365,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-3-7-sonnet",
@@ -5335,8 +5381,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-3-5-haiku",
@@ -5351,8 +5397,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-3-5-sonnet",
@@ -5367,8 +5413,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-google-gemini-3-pro",
@@ -5383,8 +5429,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-4-5-sonnet",
@@ -5399,8 +5445,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-4-1",
@@ -5415,8 +5461,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-4-1-nano",
@@ -5431,8 +5477,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-4-1-mini",
@@ -5447,8 +5493,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-nano",
@@ -5463,8 +5509,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-mini",
@@ -5479,8 +5525,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-google-gemini-2-5-flash",
@@ -5495,8 +5541,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-oss-120b",
@@ -5511,8 +5557,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-deepseek-ai-deepseek-v3-1",
@@ -5528,8 +5574,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-xai-grok-4",
@@ -5544,8 +5590,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-deepseek-ai-deepseek-r1",
@@ -5561,8 +5607,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-8-max-0902",
@@ -5578,8 +5624,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.8-max-0902",
     "discovered_at": "2026-09-07",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "deepseek-v4-1-flash",
@@ -5610,8 +5656,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen2-5-7b-instruct-turbo",
@@ -5627,8 +5673,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-mistralai-mistral-7b-instruct-v0-1",
@@ -5659,8 +5705,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-moonshotai-kimi-k2-6",
@@ -5676,8 +5722,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-moonshotai-kimi-k2-5-fp4",
@@ -5693,8 +5739,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-minimaxai-minimax-m2-7",
@@ -5710,8 +5756,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-zai-org-glm-5",
@@ -5727,8 +5773,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-zai-org-glm-5-1",
@@ -5744,8 +5790,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-deepseek-ai-deepseek-r1-0528",
@@ -5761,8 +5807,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-coder-next-fp8",
@@ -5778,8 +5824,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-vl-32b-instruct",
@@ -5795,8 +5841,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwen3-vl-8b-instruct",
@@ -5812,8 +5858,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-mistralai-ministral-3-14b-instruct-2512",
@@ -5829,8 +5875,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-nvidia-nvidia-nemotron-nano-9b-v2",
@@ -5846,8 +5892,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-mistralai-mistral-7b-instruct-v0-3",
@@ -5863,8 +5909,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-qwen-qwq-32b",
@@ -5914,8 +5960,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-arcee-ai-trinity-mini",
@@ -5930,8 +5976,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 128000
   },
   {
@@ -6031,8 +6077,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 4096
   },
   {
@@ -6048,8 +6094,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 131072
   },
   {
@@ -6065,8 +6111,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 131072
   },
   {
@@ -6138,8 +6184,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 32768
   },
   {
@@ -6183,8 +6229,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 32768
   },
   {
@@ -6200,8 +6246,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 32768
   },
   {
@@ -6231,8 +6277,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-21",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "context_window": 32768
   },
   {
@@ -6340,8 +6386,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.8-max-prime",
     "discovered_at": "2026-09-28",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "qwen3-8-omni-flash",
@@ -6357,8 +6403,8 @@
     "source_url": "https://openrouter.ai/models/qwen/qwen3.8-omni-flash",
     "discovered_at": "2026-09-28",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "glm-5-3-prime",
@@ -6408,8 +6454,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-28",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-together-tev1-4b-experimental",
@@ -6425,8 +6471,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-09-28",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "openai-gpt-6-1-sol-pro",
@@ -6499,8 +6545,8 @@
     "source_url": "https://openrouter.ai/models/nvidia/switchyard",
     "discovered_at": "2026-10-05",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "anthropic-claude-haiku-5-5",
@@ -6611,8 +6657,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-10-19",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-nvidia-nvidia-nemotron-3-5-super-vl",
@@ -6628,8 +6674,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-10-19",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-reflection-beam-1-0-501b-a23b",
@@ -6645,8 +6691,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-10-19",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-deepseek-ai-deepseek-v4-1-flash-1017",
@@ -6662,8 +6708,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-10-19",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-minimaxai-minimax-m3-1-flash",
@@ -6679,8 +6725,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-10-26",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "openai-gpt-6-1-terra-pro",
@@ -6790,8 +6836,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-09",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-moonshotai-kimi-k3-1-pro",
@@ -6807,8 +6853,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-09",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-ricursive-ai-ripple-65b-preview",
@@ -6824,8 +6870,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-09",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "anthropic-claude-fable-5-2",
@@ -6913,8 +6959,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-thinkingmachines-inkling-2-small",
@@ -6930,8 +6976,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-fable-5",
@@ -6946,8 +6992,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-fable-5-2",
@@ -6962,8 +7008,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-opus-4-6",
@@ -6978,8 +7024,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-opus-4-7",
@@ -6994,8 +7040,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-opus-5-5",
@@ -7010,8 +7056,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-sonnet-4-6",
@@ -7026,8 +7072,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-anthropic-claude-sonnet-5",
@@ -7042,8 +7088,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-google-gemini-3-flash",
@@ -7058,8 +7104,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-google-gemini-3-1-pro",
@@ -7074,8 +7120,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-google-gemini-3-5-flash",
@@ -7090,8 +7136,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-20b-code-instruct-8k",
@@ -7106,8 +7152,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-3-0-2b-instruct",
@@ -7122,8 +7168,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-3-0-8b-instruct",
@@ -7138,8 +7184,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-3-1-2b-instruct",
@@ -7154,8 +7200,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-3-1-8b-instruct",
@@ -7170,8 +7216,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-3-2-8b-instruct",
@@ -7186,8 +7232,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-4-0-h-small",
@@ -7202,8 +7248,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-4-1-8b",
@@ -7218,8 +7264,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-4-2-8b",
@@ -7234,8 +7280,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-8b-code-instruct-128k",
@@ -7250,8 +7296,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-vision-3-3-2b",
@@ -7266,8 +7312,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-ibm-granite-granite-vision-4-1-4b",
@@ -7282,8 +7328,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-4-maverick-instruct",
@@ -7298,8 +7344,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-4-scout-instruct",
@@ -7314,8 +7360,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-llama-guard-4-12b",
@@ -7330,8 +7376,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-meta-llama-3-70b",
@@ -7346,8 +7392,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-meta-llama-3-70b-instruct",
@@ -7362,8 +7408,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-meta-llama-3-8b",
@@ -7378,8 +7424,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-meta-meta-llama-3-8b-instruct",
@@ -7394,8 +7440,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-moonshotai-kimi-k2-thinking",
@@ -7410,8 +7456,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-moonshotai-kimi-k2-5",
@@ -7426,8 +7472,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-moonshotai-kimi-k2-6",
@@ -7442,8 +7488,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-pro",
@@ -7458,8 +7504,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-1",
@@ -7474,8 +7520,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-2",
@@ -7490,8 +7536,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-4",
@@ -7506,8 +7552,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-6-luna",
@@ -7522,8 +7568,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-6-sol",
@@ -7538,8 +7584,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-openai-gpt-5-6-terra",
@@ -7554,8 +7600,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-perceptron-ai-inc-isaac-0-1",
@@ -7570,8 +7616,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-qwen-qwen3-7-plus",
@@ -7586,8 +7632,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-snowflake-snowflake-arctic-instruct",
@@ -7602,8 +7648,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "replicate-google-gemini-4-carbon",
@@ -7619,8 +7665,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-16",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "openai-gpt-6-2-astra-pro",
@@ -7723,8 +7769,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-23",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-tencent-hy4",
@@ -7740,8 +7786,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-23",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "cloudflare-cf-thinkingmachines-inkling-2-small",
@@ -7757,8 +7803,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-23",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "together-deepseek-ai-deepseek-v4-1-flash-1017-fast",
@@ -7774,8 +7820,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-11-30",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "openai-gpt-5-6-cyber",
@@ -7897,8 +7943,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-12-07",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "openai-gpt-6-3-astra",
@@ -7964,8 +8010,8 @@
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-12-14",
     "status": "pending",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23"
   },
   {
     "id": "openai-gpt-6-2-cyber",
@@ -8208,9 +8254,11 @@
     "source_key": "mistralai/pixtral-large-2502",
     "source_url": "https://openrouter.ai/models/mistralai/pixtral-large-2502",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
-    "status": "pending"
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
+    "status": "promoted",
+    "promoted_at": "2026-12-23",
+    "auto_promoted": true
   },
   {
     "id": "mistral-medium-3-5",
@@ -8339,8 +8387,8 @@
     "source_key": "mistralai/voxtral-small-24b-2507",
     "source_url": "https://openrouter.ai/models/mistralai/voxtral-small-24b-2507",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   },
   {
@@ -8451,8 +8499,8 @@
     "source_key": "x-ai/grok-4.6",
     "source_url": "https://openrouter.ai/models/x-ai/grok-4.6",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   },
   {
@@ -8468,8 +8516,8 @@
     "source_key": "x-ai/grok-4.5",
     "source_url": "https://openrouter.ai/models/x-ai/grok-4.5",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   },
   {
@@ -8485,8 +8533,8 @@
     "source_key": "x-ai/grok-4.20-multi-agent",
     "source_url": "https://openrouter.ai/models/x-ai/grok-4.20-multi-agent",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   },
   {
@@ -8502,8 +8550,8 @@
     "source_key": "x-ai/grok-4.20",
     "source_url": "https://openrouter.ai/models/x-ai/grok-4.20",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   },
   {
@@ -8614,8 +8662,8 @@
     "source_key": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214",
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   },
   {
@@ -8631,8 +8679,8 @@
     "source_key": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   },
   {
@@ -8648,8 +8696,8 @@
     "source_key": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
     "source_url": "https://models.litellm.ai/",
     "discovered_at": "2026-12-22",
-    "seen_count": 8,
-    "last_seen_at": "2026-12-22",
+    "seen_count": 9,
+    "last_seen_at": "2026-12-23",
     "status": "pending"
   }
 ]
