@@ -19161,5 +19161,74 @@
     "benchmarks": [],
     "auto_promoted": true,
     "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+  },
+  {
+    "id": "kimi-k3-2-flash",
+    "family_id": "moonshot-kimi",
+    "provider_id": "moonshot-kimi",
+    "name": "Kimi K3 2 Flash",
+    "name_cn": "Kimi K3 2 Flash",
+    "model_id": "moonshotai/kimi-k3.2-flash",
+    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "context_window": 1048576,
+    "max_output_tokens": null,
+    "input_price_per_mtok": 0.3,
+    "output_price_per_mtok": 1.2,
+    "currency": "USD",
+    "vision_support": false,
+    "open_weight": false,
+    "speed_tier": "medium",
+    "model_type": [
+      "Chat"
+    ],
+    "capabilities": {
+      "reasoning": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "coding": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "agent": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "knowledge": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      },
+      "multilingual": {
+        "tier": "medium",
+        "basis": "自动发现登记，待官方资料复核。"
+      }
+    },
+    "best_for": [],
+    "avoid_for": [],
+    "release_date": "2026-12",
+    "source_url": "https://openrouter.ai/models/moonshotai/kimi-k3.2-flash",
+    "verified": true,
+    "verified_date": "2026-12-27",
+    "last_verified_at": "2026-12-27",
+    "last_checked_at": "2026-12-27",
+    "aliases": [
+      "kimi-k3-2-flash",
+      "Kimi K3 2 Flash",
+      "moonshotai/kimi-k3.2-flash"
+    ],
+    "status": "active",
+    "data_quality_score": 55,
+    "data_source": "community",
+    "free": false,
+    "free_note": "",
+    "cost_tier": "production",
+    "role": "chat",
+    "access_types": [
+      "official_api"
+    ],
+    "price_model": "per_token",
+    "benchmarks": [],
+    "auto_promoted": true,
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
   }
 ]
