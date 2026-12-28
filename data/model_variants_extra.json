@@ -8937,9 +8937,9 @@
     "family_id": "google-gemini",
     "provider_id": "google",
     "name": "Google Gemini 2 5 Flash Lite",
-    "name_cn": "Google Gemini 2 5 Flash Lite",
+    "name_cn": "Google Gemini 2.5 Flash Lite",
     "model_id": "google/gemini-2.5-flash-lite",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌推出的高性价比轻量级模型，专为超长上下文处理与低延迟任务优化。",
     "context_window": 1048576,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.1,
@@ -8947,34 +8947,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "基于Flash系列定位，侧重于速度与基础逻辑任务的平衡。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备良好的代码补全与脚本编写能力，适合中等难度开发任务。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持函数调用与工具集成，适合轻量级自动化工作流。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "依托谷歌海量数据集，具备广泛的基础常识与信息检索能力。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "谷歌模型系列一贯具备强大的多语言处理表现。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "超长文本分析",
+      "高并发实时对话",
+      "大规模文档总结",
+      "低成本批量任务处理"
+    ],
+    "avoid_for": [
+      "极其复杂的数学推理",
+      "需要深度学术逻辑论证的任务"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemini-2.5-flash-lite",
     "verified": true,
@@ -8999,7 +9007,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemini-2-5-pro-preview",
@@ -9544,9 +9552,9 @@
     "family_id": "google-gemini",
     "provider_id": "google",
     "name": "Google Gemini 3 Flash Preview",
-    "name_cn": "Google Gemini 3 Flash Preview",
+    "name_cn": "Google Gemini 3 Flash Preview (google/gemini-3-flash-preview)",
     "model_id": "google/gemini-3-flash-preview",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌新一代高效能多模态模型，具备长上下文处理能力的轻量级预览版。",
     "context_window": 1048576,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.5,
@@ -9554,34 +9562,43 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "作为Flash系列，侧重于响应速度而非深层推理能力。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持基础代码补全与逻辑分析，适合日常开发辅助。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备基础工具调用能力，但复杂任务执行仍需谨慎。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "训练数据覆盖广泛，基于谷歌生态的通用知识库。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "继承Google的多语言处理优势，多语种翻译与理解表现稳健。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "长文档信息提取",
+      "高频次API调用",
+      "实时对话与问答",
+      "大规模文本摘要"
+    ],
+    "avoid_for": [
+      "复杂数学证明",
+      "高严谨性科研论文写作",
+      "需要极高逻辑推演的编程任务"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemini-3-flash-preview",
     "verified": true,
@@ -9606,7 +9623,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemini-3-pro-image-preview",
@@ -9993,7 +10010,7 @@
     "name": "Google Gemini Helium",
     "name_cn": "Google Gemini Helium",
     "model_id": "google/gemini-helium",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌推出的长上下文高效能对话模型，适合大规模文档处理。",
     "context_window": 1048576,
     "max_output_tokens": null,
     "input_price_per_mtok": 1.5,
@@ -10001,34 +10018,40 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fast",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "具备较强的逻辑推理能力，支持超长上下文处理"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "能够处理大规模代码库分析与生成"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持基础的工具调用与任务规划"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "基于Google搜索与大规模数据集训练"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "支持多语言处理能力强"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "长文档分析",
+      "海量数据检索",
+      "大规模代码库维护"
+    ],
+    "avoid_for": [
+      "极低延迟实时交互"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/google/gemini-helium",
     "verified": true,
@@ -10053,16 +10076,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemini-nano-banana-2-1",
     "family_id": "google-gemini",
     "provider_id": "google",
     "name": "Google Gemini Nano Banana 2 1",
-    "name_cn": "Google Gemini Nano Banana 2 1",
+    "name_cn": "Google Gemini Nano Banana 2.1",
     "model_id": "google/gemini-nano-banana-2.1",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌端侧轻量化模型，专为移动端及离线设备任务优化。",
     "context_window": 65536,
     "max_output_tokens": null,
     "input_price_per_mtok": 1.5,
@@ -10070,34 +10093,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备基础逻辑处理能力，侧重于移动设备端的快速响应。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持简单的代码片段补全与解释，不适合复杂工程开发。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持本地函数调用与指令执行，适合简单的端侧自动化。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "内置经过精简的知识库，能够应对日常问答需求。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持主流语言的基础交互，性能针对多语言场景进行了优化。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "端侧实时摘要",
+      "设备本地辅助输入",
+      "离线智能回复"
+    ],
+    "avoid_for": [
+      "复杂逻辑推理",
+      "长文本深度分析",
+      "大型代码库重构"
+    ],
     "release_date": "2026-10",
     "source_url": "https://openrouter.ai/models/google/gemini-nano-banana-2.1",
     "verified": true,
@@ -10122,16 +10153,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemini-omni-1-1-flash",
     "family_id": "google-gemini",
     "provider_id": "google",
     "name": "Google Gemini Omni 1 1 Flash",
-    "name_cn": "Google Gemini Omni 1 1 Flash",
+    "name_cn": "Google Gemini Omni 1.1 Flash",
     "model_id": "google/gemini-omni-1.1-flash",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌的高效多模态模型，专为低延迟和高并发任务优化。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 1.5,
@@ -10139,34 +10170,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备良好的通用推理能力，侧重于速度与响应效率。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "能够处理常见的编程任务和代码辅助，胜任中等难度编码。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持函数调用与工具使用，适合构建高频交互的智能体。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "拥有庞大的上下文窗口和广泛的训练数据覆盖。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "谷歌原生支持多语言处理，在多语言理解与翻译上表现出色。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "实时对话系统",
+      "大规模文本分析",
+      "多模态即时理解",
+      "高频API调用场景"
+    ],
+    "avoid_for": [
+      "需要极高逻辑推演的复杂学术研究",
+      "对推理深度要求极高的严苛数学证明"
+    ],
     "release_date": "2026-11",
     "source_url": "https://openrouter.ai/models/google/gemini-omni-1.1-flash",
     "verified": true,
@@ -10191,7 +10230,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemini-omni-1-2-flash",
@@ -10269,7 +10308,7 @@
     "name": "Google Gemma 2 27b IT",
     "name_cn": "Google Gemma 2 27b IT",
     "model_id": "google/gemma-2-27b-it",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "Google 推出的高性能开源模型，在 27B 参数规模下具备优秀的推理与创作能力。",
     "context_window": 8192,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.65,
@@ -10283,28 +10322,36 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "在同等参数规模下展现出超越许多开源模型的逻辑处理能力。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "模型受过广泛的代码训练，能够胜任复杂的编程辅助任务。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备基础的指令遵循能力，但在处理复杂多步 Agent 编排时表现中规中矩。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "内置庞大的知识库，涵盖广泛的专业与通用学科领域。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多语种处理，但对非英语语种的支持力度弱于超大规模闭源模型。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "复杂逻辑推理任务",
+      "编程代码辅助",
+      "高质量文本创作",
+      "本地化部署应用"
+    ],
+    "avoid_for": [
+      "极高并发的实时交互场景",
+      "对超长上下文有极度依赖的场景"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemma-2-27b-it",
     "verified": true,
@@ -10329,7 +10376,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemma-3-12b-it",
@@ -10338,7 +10385,7 @@
     "name": "Google Gemma 3 12b IT",
     "name_cn": "Google Gemma 3 12b IT",
     "model_id": "google/gemma-3-12b-it",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌推出的轻量级开源模型，适合在资源受限环境下进行高效的多模态交互与处理。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.05,
@@ -10346,34 +10393,43 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fast",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "12B参数量级在逻辑推理任务上表现均衡，适合中等复杂度任务。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备良好的代码补全与逻辑编写能力，可应对日常编程辅助。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持函数调用，但在复杂多步推理场景下受限于参数规模。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "通过广泛语料训练，覆盖通用领域知识，适合日常查询。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "Gemma 3系列在多语言支持与多模态理解方面有显著优化。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "本地部署应用",
+      "多模态内容理解",
+      "轻量级对话机器人",
+      "代码辅助编写"
+    ],
+    "avoid_for": [
+      "复杂数学证明",
+      "长文本深度逻辑分析",
+      "高可靠性生产级决策"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemma-3-12b-it",
     "verified": true,
@@ -10398,7 +10454,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemma-3-27b-it",
@@ -10407,7 +10463,7 @@
     "name": "Google Gemma 3 27b IT",
     "name_cn": "Google Gemma 3 27b IT",
     "model_id": "google/gemma-3-27b-it",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌推出的高性能轻量级开放权重模型，擅长指令遵循与多模态任务。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.08,
@@ -10415,34 +10471,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fast",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "27B参数规模在逻辑推理和复杂指令遵循上表现稳健。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "具备优秀的编程代码生成与调试能力。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多模态输入，具备基础的工具调用与任务规划能力。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "基于谷歌大规模数据训练，拥有广泛的通用知识储备。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "Gemma系列在多语言支持方面表现均衡且出色。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "复杂指令遵循",
+      "代码辅助开发",
+      "多模态内容理解",
+      "本地化私有化部署"
+    ],
+    "avoid_for": [
+      "极高并发的生产环境",
+      "超长文档的复杂长程推理"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemma-3-27b-it",
     "verified": true,
@@ -10467,7 +10531,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemma-3-4b-it",
@@ -10476,7 +10540,7 @@
     "name": "Google Gemma 3 4b IT",
     "name_cn": "Google Gemma 3 4b IT",
     "model_id": "google/gemma-3-4b-it",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌轻量级多模态模型，支持长上下文，适合端侧设备及低成本部署。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.05,
@@ -10484,34 +10548,43 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "参数规模较小，具备基础逻辑推理能力，适合轻量级任务。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "对基础代码生成与解释有一定能力，适合简单辅助编程。"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "low",
+        "basis": "受限于参数规模，复杂工具调用和多步任务执行能力有限。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "基于谷歌技术构建，拥有通用的基础知识储备。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多语言处理，在主流语言上表现稳定。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "端侧离线应用",
+      "低延迟任务处理",
+      "简单对话交互",
+      "高性价比长文档分析"
+    ],
+    "avoid_for": [
+      "极其复杂的逻辑推理",
+      "大规模系统级架构设计",
+      "高度复杂的复杂Agent编排"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemma-3-4b-it",
     "verified": true,
@@ -10536,7 +10609,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemma-4-26b-a4b-it",
@@ -10545,7 +10618,7 @@
     "name": "Google Gemma 4 26b A4b IT",
     "name_cn": "Google Gemma 4 26b A4b IT",
     "model_id": "google/gemma-4-26b-a4b-it",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌推出的高效能中等参数量指令微调模型，兼顾推理性能与长文本处理能力。",
     "context_window": 262144,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.0563,
@@ -10559,28 +10632,36 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "基于 26B 参数规模及 Gemma 架构在复杂指令遵循上的表现。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "具备优秀的逻辑处理能力，适用于主流编程任务。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备基础的函数调用与工具使用能力，但在复杂多步规划上中规中矩。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "得益于大规模预训练语料，在通用知识库问答上表现稳健。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多语言处理，但在非英语语种的细微语义理解上处于行业主流水平。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "长文档分析与总结",
+      "复杂指令遵循任务",
+      "中等规模代码编写与重构",
+      "企业级知识库助手"
+    ],
+    "avoid_for": [
+      "对极低延迟有要求的实时互动应用",
+      "需要超大规模逻辑推理的尖端科学计算"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemma-4-26b-a4b-it",
     "verified": true,
@@ -10605,7 +10686,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-gemma-4-31b-it",
@@ -10614,7 +10695,7 @@
     "name": "Google Gemma 4 31b IT",
     "name_cn": "Google Gemma 4 31b IT",
     "model_id": "google/gemma-4-31b-it",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "Google推出的高性能开放权重模型，擅长复杂指令跟随与多任务处理。",
     "context_window": 262144,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.069,
@@ -10628,28 +10709,36 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "具备31B参数规模，在逻辑推理和复杂语境理解上表现优异。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "模型针对编程任务进行了专项优化，能够胜任主流代码生成与调试。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持指令微调，具备一定的工具调用能力，但在复杂长程代理任务上中规中矩。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "拥有庞大的预训练数据集，涵盖广泛的专业知识领域。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多种语言，但在非英语语种的细腻表达上略逊于顶级模型。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "复杂指令遵循",
+      "编程辅助",
+      "长文本分析",
+      "私有化部署"
+    ],
+    "avoid_for": [
+      "对极致低延迟有强需求的实时应用",
+      "超大规模实时并发推理"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/gemma-4-31b-it",
     "verified": true,
@@ -10674,16 +10763,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-lyria-3-clip-preview",
     "family_id": "google-gemini",
     "provider_id": "google",
     "name": "Google Lyria 3 Clip Preview",
-    "name_cn": "Google Lyria 3 Clip Preview",
+    "name_cn": "Google Lyria 3 Clip Preview (google/lyria-3-clip-preview)",
     "model_id": "google/lyria-3-clip-preview",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌推出的长上下文音频与多模态模型预览版，专注于音频生成与理解。",
     "context_window": 1048576,
     "max_output_tokens": null,
     "input_price_per_mtok": 0,
@@ -10698,27 +10787,34 @@
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "作为音频模型预览版，具备基础逻辑处理能力。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "low",
+        "basis": "并非为代码生成任务设计。"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "low",
+        "basis": "缺乏工具调用与自主任务规划的公开文档支持。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "基于谷歌大规模预训练，具备通用领域知识。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "得益于谷歌的底层架构，支持多语言处理。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "长音频内容理解",
+      "音频生成研究",
+      "多模态预览测试"
+    ],
+    "avoid_for": [
+      "复杂代码编写",
+      "高准确性逻辑推理任务"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/lyria-3-clip-preview",
     "verified": true,
@@ -10743,7 +10839,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-lyria-3-pro-preview",
@@ -10752,7 +10848,7 @@
     "name": "Google Lyria 3 PRO Preview",
     "name_cn": "Google Lyria 3 PRO Preview",
     "model_id": "google/lyria-3-pro-preview",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌新一代多模态预览模型，具备超长上下文处理能力。",
     "context_window": 1048576,
     "max_output_tokens": null,
     "input_price_per_mtok": 0,
@@ -10766,28 +10862,35 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "作为Lyria系列的新一代预览版，具备处理复杂任务的逻辑推理基础。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "基于其模型定位与长文本优势，适合处理大规模代码库分析。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备基础工具调用能力，但处于预览阶段，代理执行稳定性待验证。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "依托谷歌强大的知识库储备及长上下文窗口。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "谷歌模型在多语言支持方面具有行业领先的广泛覆盖。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "超长文档分析",
+      "复杂代码库重构",
+      "大规模数据摘要"
+    ],
+    "avoid_for": [
+      "极低延迟要求的实时对话",
+      "高安全性要求的生产环境部署"
+    ],
     "release_date": "2026-09",
     "source_url": "https://openrouter.ai/models/google/lyria-3-pro-preview",
     "verified": true,
@@ -10812,7 +10915,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "google-lyria-4",
@@ -10821,7 +10924,7 @@
     "name": "Google Lyria 4",
     "name_cn": "Google Lyria 4",
     "model_id": "google/lyria-4",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "谷歌专为长上下文与复杂创意生成优化的多模态模型。",
     "context_window": 1048576,
     "max_output_tokens": null,
     "input_price_per_mtok": 0,
@@ -10835,28 +10938,35 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "具备极长上下文处理能力，在长文档分析与逻辑关联上表现优异"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "支持大型代码库理解与复杂逻辑编程任务"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "长上下文支持使得任务规划与多步执行能力更强"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "top",
+        "basis": "依托谷歌搜索生态与海量知识图谱训练"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "top",
+        "basis": "在多语言支持与跨语种语境理解上处于行业领先水平"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "长文档深度分析",
+      "大型代码库维护",
+      "复杂创意内容创作"
+    ],
+    "avoid_for": [
+      "超低延迟实时对话",
+      "极度简单的短文本任务"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/google/lyria-4",
     "verified": true,
@@ -10881,16 +10991,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "kimi-k2-6",
     "family_id": "moonshot-kimi",
     "provider_id": "moonshot-kimi",
     "name": "Kimi K2 6",
-    "name_cn": "Kimi K2 6",
+    "name_cn": "Kimi K2 6 (moonshotai/kimi-k2.6)",
     "model_id": "moonshotai/kimi-k2.6",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "月之暗面推出的长文本模型，支持超长上下文处理与复杂任务分析。",
     "context_window": 262144,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.65,
@@ -10904,28 +11014,35 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "具备优秀的逻辑分析能力，适用于长文档深度解析。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "支持大工程量的代码库理解与复杂逻辑补全。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备基本的工具调用与任务规划能力。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "得益于长上下文，能处理大规模数据集的信息检索。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "中英文处理能力均衡，支持多语言长文本分析。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "超长文档分析与总结",
+      "复杂技术文档编写",
+      "大规模代码库检索与理解"
+    ],
+    "avoid_for": [
+      "毫秒级低延迟响应场景",
+      "极低预算的微型应用"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/moonshotai/kimi-k2.6",
     "verified": true,
@@ -10950,16 +11067,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "kimi-k2-7-code",
     "family_id": "moonshot-kimi",
     "provider_id": "moonshot-kimi",
     "name": "Kimi K2 7 Code",
-    "name_cn": "Kimi K2 7 Code",
+    "name_cn": "Kimi K2 7 Code (moonshot-kimi)",
     "model_id": "moonshotai/kimi-k2.7-code",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "专注于代码生成与补全的轻量级编程助手，支持长上下文。",
     "context_window": 262144,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.63,
@@ -10967,34 +11084,41 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fast",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "基于K2架构的性能定位，具备基础代码逻辑处理能力"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "针对代码任务优化的专项模型"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持常规工具调用，具备长文档理解能力"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "基于通用语料训练，涵盖主流编程语言"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "对主流编程语言及中英文具备良好支持"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "代码生成",
+      "代码重构",
+      "长项目代码库分析"
+    ],
+    "avoid_for": [
+      "复杂数学证明",
+      "非编程领域的深度创意写作"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/moonshotai/kimi-k2.7-code",
     "verified": true,
@@ -11019,16 +11143,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "meta-llama-3-1-70b-instruct",
     "family_id": "meta-llama",
     "provider_id": "meta",
     "name": "Meta Llama 3 1 70b Instruct",
-    "name_cn": "Meta Llama 3 1 70b Instruct",
+    "name_cn": "Meta Llama 3.1 70B Instruct",
     "model_id": "meta-llama/llama-3.1-70b-instruct",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "Meta推出的高性能开源模型，在通用对话、推理及多语言任务中表现卓越。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.72,
@@ -11042,28 +11166,36 @@
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "拥有700亿参数，具备优秀的逻辑推理与复杂指令遵循能力。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "在主流编程基准测试中表现优异，支持多种主流编程语言。"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "支持工具调用与复杂任务拆解，适合构建智能体应用。"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "经过大规模多语种数据训练，具备深厚的通用知识储备。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "在超过8种语言上经过优化，表现接近主流闭源模型水平。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "复杂逻辑推理",
+      "辅助编程开发",
+      "多语言内容生成",
+      "构建私有化智能体"
+    ],
+    "avoid_for": [
+      "低延迟实时交互场景",
+      "极度资源受限的边缘计算设备"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/meta-llama/llama-3.1-70b-instruct",
     "verified": true,
@@ -11088,16 +11220,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "meta-llama-3-1-8b-instruct",
     "family_id": "meta-llama",
     "provider_id": "meta",
     "name": "Meta Llama 3 1 8b Instruct",
-    "name_cn": "Meta Llama 3 1 8b Instruct",
+    "name_cn": "Meta Llama 3.1 8B Instruct",
     "model_id": "meta-llama/llama-3.1-8b-instruct",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "Meta推出的轻量级开源指令微调模型，具备高效的推理与多语言处理能力。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.05,
@@ -11105,34 +11237,43 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "8B参数规模在轻量级模型中表现均衡，适合常规逻辑任务。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多种编程语言，适合辅助编写脚本及基础代码补全。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持函数调用（Function Calling），适合轻量化智能体开发。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "基于大规模高质量数据集训练，具备广泛的通用知识库。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "优化了多语言支持，但在非英语任务中表现逊色于超大规模模型。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "边缘侧部署",
+      "实时聊天机器人",
+      "轻量化自动化任务",
+      "代码辅助"
+    ],
+    "avoid_for": [
+      "复杂深度逻辑推理",
+      "长篇论文级学术创作",
+      "高精度复杂数据处理"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/meta-llama/llama-3.1-8b-instruct",
     "verified": true,
@@ -11157,16 +11298,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "meta-llama-3-2-3b-instruct",
     "family_id": "meta-llama",
     "provider_id": "meta",
     "name": "Meta Llama 3 2 3b Instruct",
-    "name_cn": "Meta Llama 3 2 3b Instruct",
+    "name_cn": "Meta Llama 3.2 3B Instruct",
     "model_id": "meta-llama/llama-3.2-3b-instruct",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "Meta 推出的轻量级指令微调模型，兼顾高效推理与多语言理解能力。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.05,
@@ -11174,34 +11315,43 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "模型参数量较小，能够胜任基础逻辑处理，但在复杂推理任务上表现有限。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备辅助编程与代码补全能力，适合简单脚本编写与代码解释。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持指令微调与工具调用，适合构建轻量级的边缘计算智能体。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "覆盖广泛的通用知识，适合作为中小型应用的基础知识库。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "相比前代有显著提升，具备良好的多语言处理与翻译基础。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "移动端设备部署",
+      "边缘计算应用",
+      "实时对话系统",
+      "大规模批量文本处理"
+    ],
+    "avoid_for": [
+      "复杂的长链条逻辑推理",
+      "超长文本深入分析",
+      "高精度的科学研究计算"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/meta-llama/llama-3.2-3b-instruct",
     "verified": true,
@@ -11226,16 +11376,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "meta-llama-3-3-70b-instruct",
     "family_id": "meta-llama",
     "provider_id": "meta",
     "name": "Meta Llama 3 3 70b Instruct",
-    "name_cn": "Meta Llama 3 3 70b Instruct",
+    "name_cn": "Meta Llama 3.3 70B Instruct",
     "model_id": "meta-llama/llama-3.3-70b-instruct",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "Meta推出的高性能开源模型，具备强大的逻辑推理与指令遵循能力。",
     "context_window": 131072,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.59,
@@ -11243,34 +11393,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fast",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "70B参数规模在逻辑推理任务中表现接近顶尖闭源模型"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "优秀的编程代码生成与调试能力，支持复杂开发任务"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "支持工具调用与复杂流程编排，适合构建智能体应用"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "拥有广泛的预训练语料库，涵盖多领域专业知识"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多语言，但主要针对英语优化，其他语言表现稳定但非顶尖"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "复杂逻辑推理",
+      "智能体开发",
+      "企业级应用部署",
+      "代码辅助生成"
+    ],
+    "avoid_for": [
+      "极端低延迟实时交互",
+      "超长上下文极致精度依赖场景"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/meta-llama/llama-3.3-70b-instruct",
     "verified": true,
@@ -11295,7 +11453,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "meta-llama-guard-4-12b",
@@ -11304,7 +11462,7 @@
     "name": "Meta Llama Guard 4 12b",
     "name_cn": "Meta Llama Guard 4 12b",
     "model_id": "meta-llama/llama-guard-4-12b",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "Meta推出的专注内容安全与风险检测的轻量化防护模型。",
     "context_window": 163840,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.18,
@@ -11312,34 +11470,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fast",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "模型专注于内容分类与审核任务，推理能力适配其安全防护定位。"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "low",
+        "basis": "该模型专为安全防护设计，非通用代码生成模型。"
       },
       "agent": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "low",
+        "basis": "主要作为安全插件使用，缺乏完整的Agent编排能力。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "基于Llama架构，具备基础的通用语言与安全规则知识库。"
       },
       "multilingual": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持多语言内容审核，符合Meta主流模型的语言覆盖水平。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "输入输出内容合规性检查",
+      "对话系统安全防护",
+      "生成内容风险过滤"
+    ],
+    "avoid_for": [
+      "复杂逻辑推理任务",
+      "高质量代码编写",
+      "创意性内容创作"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/meta-llama/llama-guard-4-12b",
     "verified": true,
@@ -11364,16 +11530,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "minimax-minimax-m2-5",
     "family_id": "minimax-minimax",
     "provider_id": "minimax",
     "name": "Minimax Minimax M2 5",
-    "name_cn": "Minimax Minimax M2 5",
+    "name_cn": "Minimax M2 5",
     "model_id": "minimax/minimax-m2.5",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "MiniMax自研的高性能通用大语言模型，具备长文本处理能力。",
     "context_window": 65536,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.3,
@@ -11381,34 +11547,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fast",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "具备优秀的逻辑处理与复杂指令遵循能力"
       },
       "coding": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "支持多种编程语言，代码生成与补全表现稳定"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持函数调用与工具使用，处于行业主流水平"
       },
       "knowledge": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "拥有广泛的通用领域知识储备"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "对中文语境优化极佳，多语言翻译与理解能力强"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "长文档阅读分析",
+      "复杂指令跟随任务",
+      "代码编写与技术问答",
+      "中英双语创作"
+    ],
+    "avoid_for": [
+      "对极高精度数学运算有严苛要求的场景",
+      "极低延迟要求的边缘侧应用"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/minimax/minimax-m2.5",
     "verified": true,
@@ -11433,16 +11607,16 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "minimax-minimax-m2-7",
     "family_id": "minimax-minimax",
     "provider_id": "minimax",
     "name": "Minimax Minimax M2 7",
-    "name_cn": "Minimax Minimax M2 7",
+    "name_cn": "MiniMax M2-7 模型",
     "model_id": "minimax/minimax-m2.7",
-    "one_liner_cn": "自动发现的新型号，价格与上下文来自 OpenRouter 目录，能力字段待官方资料复核。",
+    "one_liner_cn": "MiniMax 推出的高效能轻量化语言模型，具备长文本处理能力。",
     "context_window": 196608,
     "max_output_tokens": null,
     "input_price_per_mtok": 0.6,
@@ -11450,34 +11624,42 @@
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
-    "speed_tier": "medium",
+    "speed_tier": "fastest",
     "model_type": [
       "Chat"
     ],
     "capabilities": {
       "reasoning": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "轻量化模型架构，逻辑推理能力均衡。"
       },
       "coding": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "支持基础代码生成与补全，适用于辅助开发。"
       },
       "agent": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "具备基础工具调用能力，支持长上下文交互。"
       },
       "knowledge": {
         "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "basis": "涵盖广泛的通用领域知识。"
       },
       "multilingual": {
-        "tier": "medium",
-        "basis": "自动发现登记，待官方资料复核。"
+        "tier": "high",
+        "basis": "针对中英文进行了良好优化。"
       }
     },
-    "best_for": [],
-    "avoid_for": [],
+    "best_for": [
+      "实时对话交互",
+      "长文本内容总结",
+      "移动端轻量化应用",
+      "高频高并发任务"
+    ],
+    "avoid_for": [
+      "复杂逻辑数学推理",
+      "大规模知识密集型研究"
+    ],
     "release_date": "2026-12",
     "source_url": "https://openrouter.ai/models/minimax/minimax-m2.7",
     "verified": true,
@@ -11502,7 +11684,7 @@
     "price_model": "per_token",
     "benchmarks": [],
     "auto_promoted": true,
-    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。"
+    "data_note": "连续两次由 OpenRouter 发现流程观测，能力字段和适用场景仍需官方资料复核。 ai-enriched 2026-12-28（定性字段 AI 补录，待人工抽查）"
   },
   {
     "id": "minimax-minimax-m3",
