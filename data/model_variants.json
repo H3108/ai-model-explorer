@@ -1638,8 +1638,8 @@
     "one_liner_cn": "智谱最新旗舰，1M 上下文，长程 agent。",
     "context_window": 1048576,
     "max_output_tokens": 128000,
-    "input_price_per_mtok": 0.62,
-    "output_price_per_mtok": 2.42,
+    "input_price_per_mtok": 0.065,
+    "output_price_per_mtok": 5.2,
     "currency": "USD",
     "vision_support": false,
     "open_weight": false,
@@ -1701,7 +1701,8 @@
     "data_source": "official",
     "last_verified_at": "2026-08-05",
     "price_model": "per_token",
-    "benchmarks": []
+    "benchmarks": [],
+    "last_checked_at": "2026-12-30"
   },
   {
     "id": "glm-5",
